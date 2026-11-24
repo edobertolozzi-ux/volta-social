@@ -1,0 +1,44 @@
+# Configurazione del cliente. Creata da scripts/nuovo_cliente.py, modificabile a mano.
+nome: "La Bolla Hair Spa"
+slug: la-bolla
+settore: beauty              # ristorazione | hotel | beauty | benessere | negozio | servizi | altro
+citta: "Borgo a Mozzano"
+attivo: true
+
+contatto:
+  referente: "Sara (titolare)"
+  telefono: "+39 0583 1381270"
+
+canali:
+  instagram: true
+  facebook: true
+
+pubblicazione:
+  # Scelta di Edoardo (24/11/2026): niente Upload-Post per La Bolla. I post approvati li programma Claude
+  # a mano in Meta Business Suite (Planner), dal browser con l'accesso di Edoardo. scheduler.py non va usato.
+  metodo: meta_business_suite
+  scheduler_profilo: ""      # vuoto: non si usa Upload-Post
+  facebook_page_id: ""       # da segnare quando si apre Business Suite
+  fuso_orario: Europe/Rome
+  # Video originali: sul PC, non su Drive (scelta di Edoardo)
+  cartella_video_pc: 'C:\Users\stefa\OneDrive\Desktop\La Bolla - video social'
+
+frequenza:
+  post_settimana: 3
+  story_settimana: 0
+  formati_preferiti: [reel, carosello, foto]   # in ordine di priorità (si parte dai video di Edoardo)
+  orari_preferiti: ["12:30", "19:00"]
+  giorni_chiusura: [domenica, lunedi]
+
+drive:
+  remote: drive              # remote rclone (drive o dropbox)
+  cartella: "VOLTA/La Bolla Hair Spa"
+
+ai:
+  tetto_mensile_eur: 5       # spesa massima al mese per immagini e video AI
+  video_ai_mese_max: 2       # numero massimo di video AI al mese
+
+approvazione:
+  email_report_cliente: ""   # a chi va la bozza del report mensile
+
+note: ""

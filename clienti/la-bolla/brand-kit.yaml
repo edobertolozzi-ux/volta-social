@@ -1,0 +1,36 @@
+# Brand kit di La Bolla Hair Spa, letto da scripts/grafica.py.
+# Proposta del 24/11/2026, da approvare da Edoardo.
+# Colori dalla palette del sito «Malva e foglia d'oro» (C:\Users\stefa\la-bolla\app\globals.css), font del sito.
+colori:
+  primario: "#2B211C"          # caffè: il legno scuro dei soffitti. Fondo di annunci, promo e cartelli finali
+  secondario: "#E6DBD5"        # cipria scura: fondo delle citazioni (sul sito è il fondo delle sezioni alternate)
+  sfondo: "#EFE8E4"            # cipria: fondo chiaro di lettura
+  testo: "#2B211C"             # caffè, mai nero puro
+  testo_su_primario: "#EFE8E4" # cipria sul caffè, mai bianco ottico
+  accento: "#B08A50"           # oro antico: la foglia d'oro del sito (#BF9A5C) appena scurita, perché la scritta
+                               # bianca delle etichette si legga (contrasto 3,2). Solo prezzi, numeri, etichette
+
+# Colori di supporto del sito: non letti dagli script, da usare nei template personalizzati o a mano.
+#   prugna   #5E4A44  bottoni e superfici scure secondarie
+#   malva    #B9A5A2  le pareti del salone: linee sottili, tondi, dettagli (mai sotto testo oro)
+#   oro sito #BF9A5C  oro pieno, solo su fondo caffè (filetti, numeri)
+#   salvia   #8FA596  la poltrona verde: solo un piccolo tocco, mai protagonista
+
+font:
+  titoli: "Fraunces"           # sul sito peso 380, morbido (SOFT 100), con il corsivo per le parole chiave
+  titoli_peso: 400
+  testi: "Manrope"
+  testi_peso: 400
+
+# Logo: file locali del sito del salone (grafica.py accetta percorsi assoluti esistenti).
+# La scritta calligrafica «La Bolla» si legge bene anche piccola; il lockup con il simbolo SAR Hair Stylist
+# (C:\Users\stefa\la-bolla\public\brand\la-bolla-lockup-caffe.png e -cipria.png) va solo nei cartelli finali fatti a mano.
+logo: 'C:\Users\stefa\la-bolla\public\brand\la-bolla-scritta-caffe.png'          # caffè, per fondi chiari
+logo_chiaro: 'C:\Users\stefa\la-bolla\public\brand\la-bolla-scritta-cipria.png'  # cipria, per foto e fondo caffè
+
+stile:
+  angoli_px: 999               # etichette a pillola, come le forme morbide (archi e bolle) del sito
+  titoli_maiuscoli: false
+  velatura_foto: 0.3           # le foto del salone sono già calde e in penombra: velatura leggera
+  mostra_logo: true
+  firma: "labollahairspa.it"

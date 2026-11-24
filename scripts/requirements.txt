@@ -5,4 +5,5 @@ pillow-heif>=0.16
 requests>=2.31
 markdown>=3.5
 playwright>=1.45
-# opzionale, per i sottotitoli automatici (monta_video.py --trascrivi): faster-whisper
+# opzionale, per trascrivere i video (trascrivi_video.py) e i sottotitoli automatici (monta_video.py --trascrivi):
+# faster-whisper  (python -m pip install faster-whisper; su Windows serve anche tzdata)
