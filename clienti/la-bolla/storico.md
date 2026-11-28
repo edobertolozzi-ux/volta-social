@@ -20,3 +20,8 @@
   Foto vere del sito ritoccate con ChatGPT (abbonamento di Edoardo, da Chrome: luci dorate, abete, candele; persone
   invariate). Grafiche con `clienti/la-bolla/natale/genera_kit.py`, file finiti nella cartella del desktop
   «La Bolla - Natale». Da ChatGPT si scarica con «Copia immagine» + appunti (i download automatici li blocca Chrome).
+- 2026-11-28: Sara ha fatto una sua locandina «Coccole sotto l'albero» (crema/verde/rosso, 3 pacchetti + Caldo Natale,
+  senza Nuvola). Decisioni di Edoardo: la Nuvola di Coccole resta; colori dei post restano caffè e oro; nelle caption
+  si usano le sue frasi («lasciandoti avvolgere da piccoli gesti di puro benessere», «un abbraccio avvolgente che invita
+  a rallentare, respirare e lasciarsi andare», «il tocco speciale», «Regala o regalati il benessere»); la locandina NON
+  va sui social.
