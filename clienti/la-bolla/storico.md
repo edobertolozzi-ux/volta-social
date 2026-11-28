@@ -14,3 +14,9 @@
   per ognuno trascrizione (`scripts/trascrivi_video.py`), senso del video, caption, poi piano editoriale.
 - 2026-11-24: pubblicazione con **Meta Business Suite**, non con Upload-Post: i post approvati li programma Claude
   dal browser con l'accesso di Edoardo, uno per uno dopo il suo ok.
+- 2026-11-28: tono di voce (brand.md) APPROVATO da Edoardo.
+- 2026-11-28: kit di Natale «Coccole sotto l'albero»: 8 post + 8 story (piani/2026-12.yaml). Stile grafico scelto:
+  **Bolla** (foto in una sfera di vetro con anello d'oro, medaglia d'oro col prezzo), preferito a Cornice e Arco.
+  Foto vere del sito ritoccate con ChatGPT (abbonamento di Edoardo, da Chrome: luci dorate, abete, candele; persone
+  invariate). Grafiche con `clienti/la-bolla/natale/genera_kit.py`, file finiti nella cartella del desktop
+  «La Bolla - Natale». Da ChatGPT si scarica con «Copia immagine» + appunti (i download automatici li blocca Chrome).

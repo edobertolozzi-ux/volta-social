@@ -1,7 +1,7 @@
 # Mood board — La Bolla Hair Spa
 
 > **Proposta del 24/11/2026, da approvare da Edoardo.**
-> Compilata dall'agente `brand`, approvata da Edoardo il: —
+> Compilata dall'agente `brand`, approvata da Edoardo il: 28/11/2026
 > Fonti: `info.md`, testi e colori del sito (progetto `C:\Users\stefa\la-bolla`, online su labollahairspa.it), logo e 23 foto del salone usate sul sito. I fatti (prezzi, durate, promo) stanno solo in `info.md`: qui c'è lo stile.
 
 ## Identità in una frase
