@@ -1,6 +1,6 @@
 cliente: la-bolla
 mese: "2026-12"
-stato_piano: bozza
+stato_piano: approvato
 aggiornato: "2026-11-28"
 
 strategia:
@@ -26,101 +26,6 @@ strategia:
 
 post:
   # ------------------------------------------------------------ 1 dicembre
-- id: "2026-12-01-a"
-  data: "2026-12-01"
-  ora: "19:00"
-  canali: [instagram, facebook]
-  formato: carosello
-  pilastro: "I rituali da regalare"
-  obiettivo: "Vendita voucher di Natale online"
-  idea: "Apertura della campagna «Coccole sotto l'albero»: copertina con lo spazio e lo specchio dorato, una slide per ciascuno dei 4 rituali con prezzo, slide finale «Regala in un minuto»"
-  media:
-    lavorazione: grafica
-    sorgente:
-    - spazio-specchio-dorato-5066.jpg
-    - rituale-massaggio-testa-4864.jpg
-    - sensoriale-gua-sha-viso-4783.jpg
-    - regala-massaggio-piedi-5217.jpg
-    - rituale-lavaggio-schiuma-4932.jpg
-    - regala-massaggio-mani-5029.jpg
-    template: "natale-bolla"
-    testi_grafica:
-    - {kicker: "Natale 2026", titolo: "Coccole sotto l'albero", sotto: "Quattro rituali da regalare, o da regalarti", prezzo: "", cta: "Sfoglia"}
-    - {kicker: "Coccole sotto l'albero", titolo: "Il Rituale delle Piccole Coccole", sotto: "Cute purificata, massaggio alla testa, vapore, coccole a viso e mani", prezzo: "60 €", cta: "Regalalo su labollahairspa.it", elenco: &id001 [Purificazione della cute, Massaggio rilassante alla testa, Lavaggio dei capelli, Trattamento delle lunghezze con vapore, Coccole dedicate a viso e mani]}
-    - {kicker: "Coccole sotto l'albero", titolo: "Abbraccio di Natale", sotto: "Le Piccole Coccole più un massaggio a viso e décolleté", prezzo: "80 €", cta: "Regalalo su labollahairspa.it", elenco: &id002 [Tutto il Rituale delle Piccole Coccole, Massaggio a viso e décolleté]}
-    - {kicker: "Coccole sotto l'albero", titolo: "Dolce Abbandono", sotto: "Le coccole arrivano fino alle gambe, dalla testa ai piedi", prezzo: "95 €", cta: "Regalalo su labollahairspa.it", elenco: &id003 [Tutto l’Abbraccio di Natale, Trattamento dedicato alle gambe]}
-    - {kicker: "Coccole sotto l'albero", titolo: "Nuvola di Coccole", sotto: "Il rituale invernale: vapore, cascata, stone massage, panni caldi", prezzo: "130 €", cta: "Regalalo su labollahairspa.it", elenco: &id004 [Consulenza, Pretrattamento cute e capelli, Massaggio cute, Lavaggio, Trattamento Nuvola, Vapore, Cascata, Piega, Stone massage, Panni caldi]}
-    - {kicker: "Coccole sotto l'albero", titolo: "Regala in un minuto", sotto: "Arriva via email il giorno che scegli, anche a Natale", prezzo: "", cta: "labollahairspa.it/regala"}
-    prompt_ai: ""
-    pronto: []
-  caption: |
-    Il Natale più bello è quello che ti regala un momento per te.
-
-    Quest'anno sotto l'albero mettiamo del tempo: quattro rituali di Natale, da regalare o da regalarti. Sfoglia le foto: per ognuno ti raccontiamo cosa comprende.
-
-    ✦ Il Rituale delle Piccole Coccole · 60 €
-    ✦ Abbraccio di Natale · 80 €
-    ✦ Dolce Abbandono · 95 €
-    ✦ Nuvola di Coccole · 130 €, il nostro rituale invernale
-
-    ✦ Il tocco speciale: «Caldo Natale», lo Shirodhara, si aggiunge a qualsiasi rituale a 20 €
-    ✦ Valido fino al 31 marzo 2027, su appuntamento
-
-    Si regala in un minuto: scegli, scrivi due righe e decidi quando farlo arrivare via email, anche la mattina di Natale. Regala o regalati il benessere. 🎁
-
-    Regala un rituale: link in bio.
-  caption_facebook: |
-    Il Natale più bello è quello che ti regala un momento per te.
-
-    Quest'anno sotto l'albero mettiamo del tempo: quattro rituali di Natale, da regalare o da regalarti. Sfoglia le foto: per ognuno ti raccontiamo cosa comprende.
-
-    ✦ Il Rituale delle Piccole Coccole · 60 €
-    ✦ Abbraccio di Natale · 80 €
-    ✦ Dolce Abbandono · 95 €
-    ✦ Nuvola di Coccole · 130 €, il nostro rituale invernale
-
-    ✦ Il tocco speciale: «Caldo Natale», lo Shirodhara, si aggiunge a qualsiasi rituale a 20 €
-    ✦ Valido fino al 31 marzo 2027, su appuntamento
-
-    Si regala in un minuto: scegli, scrivi due righe e decidi quando farlo arrivare via email, anche la mattina di Natale. Regala o regalati il benessere. 🎁
-
-    Regala un rituale: https://labollahairspa.it/regala
-
-    #labollahairspa #regalidinatale #borgoamozzano
-  hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
-  primo_commento: ""
-  alt_text: "Il salone La Bolla: pietra a vista, specchio dorato e la parrucchiera al lavoro su una cliente seduta davanti allo specchio"
-  stato: bozza
-  revisione: {esito: "", note: ""}
-  note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-- id: "2026-12-01-b"
-  data: "2026-12-01"
-  ora: "19:05"
-  canali: [instagram, facebook]
-  formato: story
-  pilastro: "I rituali da regalare"
-  obiettivo: "Portare al post del giorno e al sito"
-  idea: "Story di lancio: lo spazio della Bolla con i quattro rituali e la fascia di prezzo"
-  media:
-    lavorazione: grafica
-    sorgente: [spazio-specchio-dorato-5066.jpg]
-    template: "natale-bolla"
-    testi_grafica:
-    - {kicker: "Coccole sotto l'albero", titolo: "Quattro rituali da regalare", sotto: "Da 60 a 130 €, via email anche la mattina di Natale", prezzo: "", cta: "Regalalo su labollahairspa.it"}
-    prompt_ai: ""
-    pronto: []
-  caption: ""
-  hashtag: []
-  primo_commento: ""
-  alt_text: "Il salone La Bolla con la pietra a vista e lo specchio dorato"
-  stato: bozza
-  revisione: {esito: "", note: ""}
-  note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 3 dicembre
 - id: "2026-12-03-a"
   data: "2026-12-03"
   ora: "19:00"
@@ -134,9 +39,10 @@ post:
     sorgente: [rituale-massaggio-testa-4864.jpg]
     template: "natale-bolla"
     testi_grafica:
-    - {kicker: "Coccole sotto l'albero", titolo: "Il Rituale delle Piccole Coccole", sotto: "Cura e leggerezza, dalla cute alle lunghezze", prezzo: "60 €", cta: "Regalalo su labollahairspa.it", elenco: *id001}
+    - {kicker: "Coccole sotto l'albero", titolo: "Il Rituale delle Piccole Coccole", sotto: "Cura e leggerezza, dalla cute alle lunghezze", prezzo: "60 €", cta: "Regalalo su labollahairspa.it", elenco: &id001 [Purificazione della cute, Massaggio rilassante alla testa, Lavaggio dei capelli, Trattamento delle lunghezze con vapore, Coccole dedicate a viso e mani]}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-03-a.png
   caption: |
     Si comincia dalle piccole cose. Come due mani sulla testa.
 
@@ -178,11 +84,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio"]
   primo_commento: ""
   alt_text: "Mani che massaggiano la testa di una donna sdraiata al lavatesta, a occhi chiusi, in luce calda"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-03-b"
   data: "2026-12-03"
   ora: "19:05"
@@ -198,17 +103,16 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Piccole Coccole", sotto: "Massaggio alla testa, vapore, coccole a viso e mani", prezzo: "60 €", cta: "Regalalo su labollahairspa.it", elenco: *id001}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-03-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "Mani che massaggiano la testa di una donna al lavatesta"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 5 dicembre
 - id: "2026-12-05-a"
   data: "2026-12-05"
   ora: "12:30"
@@ -222,9 +126,10 @@ post:
     sorgente: [sensoriale-gua-sha-viso-4783.jpg]
     template: "natale-bolla"
     testi_grafica:
-    - {kicker: "Coccole sotto l'albero", titolo: "Abbraccio di Natale", sotto: "Più un massaggio a viso e décolleté", prezzo: "80 €", cta: "Regalalo su labollahairspa.it", elenco: *id002}
+    - {kicker: "Coccole sotto l'albero", titolo: "Abbraccio di Natale", sotto: "Più un massaggio a viso e décolleté", prezzo: "80 €", cta: "Regalalo su labollahairspa.it", elenco: &id002 [Tutto il Rituale delle Piccole Coccole, Massaggio a viso e décolleté]}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-05-a.png
   caption: |
     Un abbraccio si può anche regalare.
 
@@ -260,11 +165,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Una donna sdraiata a occhi chiusi mentre due mani le massaggiano il viso con una pietra di giada"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-05-b"
   data: "2026-12-05"
   ora: "19:05"
@@ -280,17 +184,16 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Abbraccio di Natale", sotto: "Un abbraccio si può anche regalare", prezzo: "80 €", cta: "Regalalo su labollahairspa.it", elenco: *id002}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-05-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "Massaggio al viso con una pietra di giada"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 9 dicembre
 - id: "2026-12-09-a"
   data: "2026-12-09"
   ora: "19:00"
@@ -304,9 +207,10 @@ post:
     sorgente: [regala-massaggio-piedi-5217.jpg]
     template: "natale-bolla"
     testi_grafica:
-    - {kicker: "Coccole sotto l'albero", titolo: "Dolce Abbandono", sotto: "Il piacere di dimenticare il tempo, dalla testa ai piedi", prezzo: "95 €", cta: "Regalalo su labollahairspa.it", elenco: *id003}
+    - {kicker: "Coccole sotto l'albero", titolo: "Dolce Abbandono", sotto: "Il piacere di dimenticare il tempo, dalla testa ai piedi", prezzo: "95 €", cta: "Regalalo su labollahairspa.it", elenco: &id003 [Tutto l’Abbraccio di Natale, Trattamento dedicato alle gambe]}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-09-a.png
   caption: |
     Il piacere di dimenticare il tempo, dalla testa ai piedi.
 
@@ -342,11 +246,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#mediavalledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Mani che massaggiano la gamba e il piede di una persona sdraiata sul lettino, coperta da un telo caldo"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-09-b"
   data: "2026-12-09"
   ora: "19:05"
@@ -362,17 +265,16 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Dolce Abbandono", sotto: "Dalla testa ai piedi, fino alle gambe", prezzo: "95 €", cta: "Regalalo su labollahairspa.it", elenco: *id003}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-09-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "Massaggio a gamba e piede sul lettino"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 12 dicembre
 - id: "2026-12-12-a"
   data: "2026-12-12"
   ora: "12:30"
@@ -386,9 +288,10 @@ post:
     sorgente: [rituale-lavaggio-schiuma-4932.jpg]
     template: "natale-bolla"
     testi_grafica:
-    - {kicker: "Coccole sotto l'albero", titolo: "Nuvola di Coccole", sotto: "Il rituale invernale, un abbraccio per i tuoi capelli", prezzo: "130 €", cta: "Regalalo su labollahairspa.it", elenco: *id004}
+    - {kicker: "Coccole sotto l'albero", titolo: "Nuvola di Coccole", sotto: "Il rituale invernale, un abbraccio per i tuoi capelli", prezzo: "130 €", cta: "Regalalo su labollahairspa.it", elenco: &id004 [Consulenza, Pretrattamento cute e capelli, Massaggio cute, Lavaggio, Trattamento Nuvola, Vapore, Cascata, Piega, Stone massage, Panni caldi]}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-12-a.png
   caption: |
     Il nostro rituale invernale ha il nome di una nuvola.
 
@@ -440,11 +343,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio"]
   primo_commento: ""
   alt_text: "Mani che lavano con la schiuma i capelli di una donna sdraiata al lavatesta, a occhi chiusi"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-12-b"
   data: "2026-12-12"
   ora: "19:05"
@@ -460,17 +362,16 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Nuvola di Coccole", sotto: "Vapore, cascata, stone massage, panni caldi", prezzo: "130 €", cta: "Regalalo su labollahairspa.it", elenco: *id004}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-12-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "Lavaggio dei capelli con la schiuma al lavatesta"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 16 dicembre
 - id: "2026-12-16-a"
   data: "2026-12-16"
   ora: "19:00"
@@ -486,7 +387,8 @@ post:
     testi_grafica:
     - {kicker: 'Il tocco speciale', titolo: "Caldo Natale", sotto: "Lo Shirodhara, da aggiungere a ogni rituale", prezzo: "20 €", cta: "Regalalo su labollahairspa.it", elenco: &id005 ['Shirodhara: un flusso di olio caldo sulla fronte', Ispirato alle tradizioni ayurvediche, Aggiungibile a qualsiasi rituale]}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-16-a.png
   caption: |
     Un filo d'olio caldo sulla fronte, e tutto il resto si ferma.
 
@@ -522,11 +424,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#toscana"]
   primo_commento: ""
   alt_text: "Una donna avvolta in un telo riposa sul lettino accanto al lavatesta, nella penombra della cabina"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-16-b"
   data: "2026-12-16"
   ora: "19:05"
@@ -542,17 +443,16 @@ post:
     testi_grafica:
     - {kicker: 'Il tocco speciale', titolo: "Caldo Natale", sotto: "Olio caldo sulla fronte, da aggiungere a ogni rituale", prezzo: "20 €", cta: "Regalalo su labollahairspa.it", elenco: *id005}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-16-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "Una donna riposa sul lettino nella penombra"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 19 dicembre
 - id: "2026-12-19-a"
   data: "2026-12-19"
   ora: "12:30"
@@ -568,7 +468,8 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Arriva la mattina di Natale", sotto: "Il voucher via email, nel giorno che scegli tu", prezzo: "", cta: "Regalalo su labollahairspa.it"}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-19-a.png
   caption: |
     Pensa alla sua faccia quando apre la mail, la mattina di Natale.
 
@@ -590,11 +491,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Mani che massaggiano con cura la mano di una persona sdraiata sul lettino"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-19-b"
   data: "2026-12-19"
   ora: "19:05"
@@ -610,17 +510,16 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Arriva la mattina di Natale", sotto: "Scegli il giorno, il voucher arriva via email", prezzo: "", cta: "Regalalo su labollahairspa.it"}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-19-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "Massaggio alle mani sul lettino"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
-  # ------------------------------------------------------------ 23 dicembre
 - id: "2026-12-23-a"
   data: "2026-12-23"
   ora: "19:00"
@@ -636,7 +535,8 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Sei ancora in tempo", sotto: "Un regalo in un minuto, via email anche a Natale", prezzo: "", cta: "Regalalo su labollahairspa.it"}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-23-a.png
   caption: |
     Sei ancora in tempo, e non serve nemmeno uscire di casa.
 
@@ -658,11 +558,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "La cascata d'acqua del lavatesta scende sui capelli scuri di una donna sdraiata a occhi chiusi"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
-
 - id: "2026-12-23-b"
   data: "2026-12-23"
   ora: "19:05"
@@ -678,12 +577,13 @@ post:
     testi_grafica:
     - {kicker: "Coccole sotto l'albero", titolo: "Sei ancora in tempo", sotto: "Un rituale in regalo, scelto in un minuto", prezzo: "", cta: "Regalalo su labollahairspa.it"}
     prompt_ai: ""
-    pronto: []
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-23-b.png
   caption: ""
   hashtag: []
   primo_commento: ""
   alt_text: "La cascata d'acqua del lavatesta sui capelli di una donna"
-  stato: bozza
+  stato: approvato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

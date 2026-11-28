@@ -1,0 +1,127 @@
+cliente: la-bolla
+mese: "2026-11"
+stato_piano: approvato
+aggiornato: "2026-11-28"
+
+strategia:
+  obiettivo_mese: "Vendere i rituali di Natale «Coccole sotto l'albero» come regalo online su labollahairspa.it/regala e far prenotare chi li riceve (voucher validi fino al 31/03/2027)"
+  pilastri:
+  - nome: "I rituali da regalare"
+    perche: "Sono il prodotto del mese: uno per post, con cosa comprende e il prezzo, così chi regala sceglie senza dubbi"
+  - nome: "Come si regala"
+    perche: "Toglie l'ultimo ostacolo all'acquisto: un minuto dal sito, voucher via email nel giorno scelto, anche la mattina di Natale"
+  - nome: "Il tempo in Bolla"
+    perche: "Le foto vere di mani, acqua e penombra fanno sentire il regalo prima di comprarlo"
+  ricorrenze:
+  - data: "2026-12-08"
+    nome: "Immacolata"
+    uso: "Inizio della corsa ai regali: il 9/12 esce Dolce Abbandono"
+  - data: "2026-12-24"
+    nome: "Vigilia di Natale"
+    uso: "Il 23/12 ultimo promemoria: il regalo si compra in un minuto e arriva via email"
+  - data: "2026-12-25"
+    nome: "Natale"
+    uso: "Il voucher può arrivare via email la mattina di Natale (post del 19/12)"
+  note_per_edoardo: "Lancio del kit di Natale anticipato a domenica 29/11 (resto del kit in piani/2026-12.yaml)."
+
+post:
+  # ------------------------------------------------------------ 1 dicembre
+- id: "2026-11-29-a"
+  data: "2026-11-29"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: carosello
+  pilastro: "I rituali da regalare"
+  obiettivo: "Vendita voucher di Natale online"
+  idea: "Apertura della campagna «Coccole sotto l'albero»: copertina con lo spazio e lo specchio dorato, una slide per ciascuno dei 4 rituali con prezzo, slide finale «Regala in un minuto»"
+  media:
+    lavorazione: grafica
+    sorgente:
+    - spazio-specchio-dorato-5066.jpg
+    - rituale-massaggio-testa-4864.jpg
+    - sensoriale-gua-sha-viso-4783.jpg
+    - regala-massaggio-piedi-5217.jpg
+    - rituale-lavaggio-schiuma-4932.jpg
+    - regala-massaggio-mani-5029.jpg
+    template: "natale-bolla"
+    testi_grafica:
+    - {kicker: "Natale 2026", titolo: "Coccole sotto l'albero", sotto: "Quattro rituali da regalare, o da regalarti", prezzo: "", cta: "Sfoglia"}
+    - {kicker: "Coccole sotto l'albero", titolo: "Il Rituale delle Piccole Coccole", sotto: "Cute purificata, massaggio alla testa, vapore, coccole a viso e mani", prezzo: "60 €", cta: "Regalalo su labollahairspa.it", elenco: [Purificazione della cute, Massaggio rilassante alla testa, Lavaggio dei capelli, Trattamento delle lunghezze con vapore, Coccole dedicate a viso e mani]}
+    - {kicker: "Coccole sotto l'albero", titolo: "Abbraccio di Natale", sotto: "Le Piccole Coccole più un massaggio a viso e décolleté", prezzo: "80 €", cta: "Regalalo su labollahairspa.it", elenco: [Tutto il Rituale delle Piccole Coccole, Massaggio a viso e décolleté]}
+    - {kicker: "Coccole sotto l'albero", titolo: "Dolce Abbandono", sotto: "Le coccole arrivano fino alle gambe, dalla testa ai piedi", prezzo: "95 €", cta: "Regalalo su labollahairspa.it", elenco: [Tutto l’Abbraccio di Natale, Trattamento dedicato alle gambe]}
+    - {kicker: "Coccole sotto l'albero", titolo: "Nuvola di Coccole", sotto: "Il rituale invernale: vapore, cascata, stone massage, panni caldi", prezzo: "130 €", cta: "Regalalo su labollahairspa.it", elenco: [Consulenza, Pretrattamento cute e capelli, Massaggio cute, Lavaggio, Trattamento Nuvola, Vapore, Cascata, Piega, Stone massage, Panni caldi]}
+    - {kicker: "Coccole sotto l'albero", titolo: "Regala in un minuto", sotto: "Arriva via email il giorno che scegli, anche a Natale", prezzo: "", cta: "labollahairspa.it/regala"}
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-a-1.png
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-a-2.png
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-a-3.png
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-a-4.png
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-a-5.png
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-a-6.png
+  caption: |
+    Il Natale più bello è quello che ti regala un momento per te.
+
+    Quest'anno sotto l'albero mettiamo del tempo: quattro rituali di Natale, da regalare o da regalarti. Sfoglia le foto: per ognuno ti raccontiamo cosa comprende.
+
+    ✦ Il Rituale delle Piccole Coccole · 60 €
+    ✦ Abbraccio di Natale · 80 €
+    ✦ Dolce Abbandono · 95 €
+    ✦ Nuvola di Coccole · 130 €, il nostro rituale invernale
+
+    ✦ Il tocco speciale: «Caldo Natale», lo Shirodhara, si aggiunge a qualsiasi rituale a 20 €
+    ✦ Valido fino al 31 marzo 2027, su appuntamento
+
+    Si regala in un minuto: scegli, scrivi due righe e decidi quando farlo arrivare via email, anche la mattina di Natale. Regala o regalati il benessere. 🎁
+
+    Regala un rituale: link in bio.
+  caption_facebook: |
+    Il Natale più bello è quello che ti regala un momento per te.
+
+    Quest'anno sotto l'albero mettiamo del tempo: quattro rituali di Natale, da regalare o da regalarti. Sfoglia le foto: per ognuno ti raccontiamo cosa comprende.
+
+    ✦ Il Rituale delle Piccole Coccole · 60 €
+    ✦ Abbraccio di Natale · 80 €
+    ✦ Dolce Abbandono · 95 €
+    ✦ Nuvola di Coccole · 130 €, il nostro rituale invernale
+
+    ✦ Il tocco speciale: «Caldo Natale», lo Shirodhara, si aggiunge a qualsiasi rituale a 20 €
+    ✦ Valido fino al 31 marzo 2027, su appuntamento
+
+    Si regala in un minuto: scegli, scrivi due righe e decidi quando farlo arrivare via email, anche la mattina di Natale. Regala o regalati il benessere. 🎁
+
+    Regala un rituale: https://labollahairspa.it/regala
+
+    #labollahairspa #regalidinatale #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Il salone La Bolla: pietra a vista, specchio dorato e la parrucchiera al lavoro su una cliente seduta davanti allo specchio"
+  stato: approvato
+  revisione: {esito: "", note: ""}
+  note_edoardo: "28/11: anticipato a domenica 29/11 su richiesta di Edoardo"
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2026-11-29-b"
+  data: "2026-11-29"
+  ora: "19:05"
+  canali: [instagram, facebook]
+  formato: story
+  pilastro: "I rituali da regalare"
+  obiettivo: "Portare al post del giorno e al sito"
+  idea: "Story di lancio: lo spazio della Bolla con i quattro rituali e la fascia di prezzo"
+  media:
+    lavorazione: grafica
+    sorgente: [spazio-specchio-dorato-5066.jpg]
+    template: "natale-bolla"
+    testi_grafica:
+    - {kicker: "Coccole sotto l'albero", titolo: "Quattro rituali da regalare", sotto: "Da 60 a 130 €, via email anche la mattina di Natale", prezzo: "", cta: "Regalalo su labollahairspa.it"}
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - Natale\2026-12-01-b.png
+  caption: ""
+  hashtag: []
+  primo_commento: ""
+  alt_text: "Il salone La Bolla con la pietra a vista e lo specchio dorato"
+  stato: approvato
+  revisione: {esito: "", note: ""}
+  note_edoardo: "28/11: anticipato a domenica 29/11 su richiesta di Edoardo"
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
