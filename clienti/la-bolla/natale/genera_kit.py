@@ -78,6 +78,53 @@ def html_story(t, logo):
 </div>"""
 
 
+def lista(voci, size, cols):
+    li = "".join(f'<li><span style="color:#e9cf9c;margin-right:12px">✦</span>{v}</li>' for v in voci)
+    return (f'<ul style="list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat({cols},max-content);'
+            f'justify-content:center;column-gap:48px;row-gap:8px;text-align:left;font-size:{size}px;color:#efe8e4">{li}</ul>')
+
+
+def html_post_elenco(t, logo):
+    voci = t["elenco"]
+    cols = 2 if len(voci) > 5 else 1
+    fs = taglia_titolo(t["titolo"], False)
+    return f"""<div class=bg></div><div class=bokeh></div>
+<img src="{logo}" style="position:absolute;top:44px;left:50px;height:64px">
+<div style="position:absolute;left:50%;top:40px;transform:translateX(-50%);width:520px;height:520px;border-radius:50%;overflow:hidden;
+ box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 2px rgba(233,207,156,.7),0 0 0 18px rgba(233,207,156,.08)">
+ <div class=foto style="width:100%;height:100%;background-position:center 35%"></div>
+ <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.34),rgba(255,255,255,0) 22%),radial-gradient(circle at 50% 50%,transparent 60%,rgba(20,14,11,.5))"></div></div>
+{medaglia(t.get('prezzo'), 'left:calc(50% + 170px);top:420px;width:140px;height:140px;font-size:42px')}
+<div style="position:absolute;left:60px;right:60px;top:600px;bottom:50px;display:flex;flex-direction:column;align-items:center;text-align:center">
+ <div class=kick>{t.get('kicker','')}</div>
+ <div class=tit style="margin:10px 0 26px;font-size:{min(fs,70)}px;line-height:1.05">{t['titolo']}</div>
+ {lista(voci, 28 if cols == 1 else 26, cols)}
+ <div style="flex:1"></div>
+ <div class=sub style="font-size:24px;margin-bottom:8px">Valido fino al 31 marzo 2027</div>
+ <div class=cta>{t.get('cta','')}</div>
+</div>"""
+
+
+def html_story_elenco(t, logo):
+    voci = t["elenco"]
+    cols = 2 if len(voci) > 5 else 1
+    fs = taglia_titolo(t["titolo"], True)
+    return f"""<div class=bg></div><div class=bokeh></div>
+<img src="{logo}" style="position:absolute;top:140px;left:50%;transform:translateX(-50%);height:90px">
+<div style="position:absolute;left:50%;top:270px;transform:translateX(-50%);width:720px;height:720px;border-radius:50%;overflow:hidden;
+ box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 2px rgba(233,207,156,.7),0 0 0 24px rgba(233,207,156,.08)">
+ <div class=foto style="width:100%;height:100%;background-position:center 35%"></div>
+ <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.34),rgba(255,255,255,0) 22%),radial-gradient(circle at 50% 50%,transparent 60%,rgba(20,14,11,.5))"></div></div>
+{medaglia(t.get('prezzo'), 'left:calc(50% + 230px);top:860px;width:170px;height:170px;font-size:52px')}
+<div style="position:absolute;left:60px;right:60px;top:1050px;text-align:center">
+ <div class=kick style="font-size:26px">{t.get('kicker','')}</div>
+ <div class=tit style="margin:14px 0 30px;font-size:{fs}px;line-height:1.05">{t['titolo']}</div>
+ {lista(voci, 32 if cols == 1 else 30, cols)}
+ <div class=sub style="font-size:28px;margin-top:30px">Valido fino al 31 marzo 2027</div>
+ <div class=cta style="margin-top:24px;font-size:26px;display:inline-block;padding:18px 34px;border:2px solid rgba(233,207,156,.8);border-radius:60px">{t.get('cta','')}</div>
+</div>"""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--solo", nargs="*")
@@ -106,7 +153,7 @@ def main():
                 if not foto.is_file():
                     print(f"{pid}-{i + 1}: manca la foto ritoccata {foto.name}, salto")
                     continue
-                corpo = (html_story if story else html_post)(t, logo)
+                corpo = ((html_story_elenco if story else html_post_elenco) if t.get('elenco') else (html_story if story else html_post))(t, logo)
                 pagina = tmp / f"{pid}-{i + 1}.html"
                 pagina.write_text(
                     f"<html><head><meta charset=utf-8><style>:root{{--w:{w}px;--h:{h}px;--foto:url('{foto.resolve().as_uri()}')}}"
