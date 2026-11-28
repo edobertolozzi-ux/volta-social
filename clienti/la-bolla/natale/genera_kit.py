@@ -90,11 +90,11 @@ def html_post_elenco(t, logo):
     fs = taglia_titolo(t["titolo"], False)
     return f"""<div class=bg></div><div class=bokeh></div>
 <img src="{logo}" style="position:absolute;top:44px;left:50px;height:64px">
-<div style="position:absolute;left:50%;top:120px;transform:translateX(-50%);width:570px;height:570px;border-radius:50%;overflow:hidden;
+<div style="position:absolute;left:50%;top:100px;transform:translateX(-50%);width:630px;height:630px;border-radius:50%;overflow:hidden;
  box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 2px rgba(233,207,156,.7),0 0 0 18px rgba(233,207,156,.08)">
  <div class=foto style="width:100%;height:100%;background-position:center 35%"></div>
  <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.34),rgba(255,255,255,0) 22%),radial-gradient(circle at 50% 50%,transparent 60%,rgba(20,14,11,.5))"></div></div>
-{medaglia(t.get('prezzo'), 'left:calc(50% + 190px);top:560px;width:140px;height:140px;font-size:42px')}
+{medaglia(t.get('prezzo'), 'left:calc(50% + 215px);top:600px;width:140px;height:140px;font-size:42px')}
 <div style="position:absolute;left:60px;right:60px;top:720px;bottom:46px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center">
  <div class=kick>{t.get('kicker','')}</div>
  <div class=tit style="margin:8px 0 22px;font-size:{min(fs,68)}px;line-height:1.05">{t['titolo']}</div>
@@ -110,11 +110,11 @@ def html_story_elenco(t, logo):
     fs = taglia_titolo(t["titolo"], True)
     return f"""<div class=bg></div><div class=bokeh></div>
 <img src="{logo}" style="position:absolute;top:140px;left:50%;transform:translateX(-50%);height:90px">
-<div style="position:absolute;left:50%;top:330px;transform:translateX(-50%);width:660px;height:660px;border-radius:50%;overflow:hidden;
+<div style="position:absolute;left:50%;top:310px;transform:translateX(-50%);width:730px;height:730px;border-radius:50%;overflow:hidden;
  box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 2px rgba(233,207,156,.7),0 0 0 24px rgba(233,207,156,.08)">
  <div class=foto style="width:100%;height:100%;background-position:center 35%"></div>
  <div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.34),rgba(255,255,255,0) 22%),radial-gradient(circle at 50% 50%,transparent 60%,rgba(20,14,11,.5))"></div></div>
-{medaglia(t.get('prezzo'), 'left:calc(50% + 210px);top:850px;width:160px;height:160px;font-size:48px')}
+{medaglia(t.get('prezzo'), 'left:calc(50% + 240px);top:900px;width:160px;height:160px;font-size:48px')}
 <div style="position:absolute;left:60px;right:60px;bottom:210px;text-align:center">
  <div class=kick style="font-size:26px">{t.get('kicker','')}</div>
  <div class=tit style="margin:14px 0 30px;font-size:{fs}px;line-height:1.05">{t['titolo']}</div>
