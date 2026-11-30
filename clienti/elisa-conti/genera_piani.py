@@ -415,6 +415,8 @@ def main():
     ap.add_argument("--primo", default="11", help="primo reel ancora da pubblicare: 1…17 oppure vf (default 11)")
     ap.add_argument("--reel", default="", help="elenco preciso dei reel da programmare, nell'ordine di uscita: es. 10,12,13,vf (vince su --primo)")
     ap.add_argument("--dal", default="2026-12-03", help="primo giorno utile, AAAA-MM-GG (default 2026-12-03)")
+    ap.add_argument("--primo-il", default="", help="giorno di uscita del primo reel, anche fuori dal lunedì/giovedì (AAAA-MM-GG)")
+    ap.add_argument("--approvati", default="", help="segna i reel come approvati: scrivere qui l'ok di Edoardo (data e parole)")
     ap.add_argument("--senza-grafiche", action="store_true", help="non mettere le grafiche di chiusura, Natale e buon anno")
     ap.add_argument("--prova", action="store_true", help="mostra le date senza scrivere i file")
     ap.add_argument("--forza", action="store_true", help="sovrascrive anche piani con post approvati o programmati")
@@ -435,7 +437,18 @@ def main():
 
     grafiche = [] if a.senza_grafiche else [g for g in GRAFICHE if dt.date.fromisoformat(g["data"]) >= dal]
     occupate = {g["data"] for g in grafiche}
-    voci = [voce_reel(r, g) for r, g in zip(da_fare, date_uscita(dal, len(da_fare), occupate))]
+    if a.primo_il:
+        # il primo reel esce in un giorno scelto (anche fuori dal lunedì/giovedì), gli altri seguono il ritmo
+        primo_giorno = dt.date.fromisoformat(a.primo_il)
+        giorni = [primo_giorno] + date_uscita(max(dal, primo_giorno + dt.timedelta(days=1)), len(da_fare) - 1, occupate)
+    else:
+        giorni = date_uscita(dal, len(da_fare), occupate)
+    voci = [voce_reel(r, g) for r, g in zip(da_fare, giorni)]
+    if a.approvati:
+        for v in voci:
+            v["stato"] = "approvato"
+            v["revisione"]["esito"] = "ok"
+            v["note_edoardo"] = a.approvati
     voci += [voce_grafica(g) for g in grafiche]
     voci.sort(key=lambda v: v["data"])
 

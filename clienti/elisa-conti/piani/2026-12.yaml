@@ -14,8 +14,8 @@ strategia:
   ricorrenze: []
   note_per_edoardo: 'I reel sono già montati e sottotitolati: si caricano così come sono. Pubblicità sanitaria: niente promesse di risultato.'
 post:
-- id: 2026-12-03-a
-  data: '2026-12-03'
+- id: 2026-12-01-a
+  data: '2026-12-01'
   ora: '18:00'
   canali:
   - instagram
@@ -54,13 +54,13 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: Descrizione riscritta il 30/11/2026 sulla trascrizione del video (quella del 27/10 seguiva un copione diverso).
-  note_edoardo: ''
-- id: 2026-12-07-a
-  data: '2026-12-07'
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-03-a
+  data: '2026-12-03'
   ora: '18:00'
   canali:
   - instagram
@@ -99,13 +99,13 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: 'Descrizione riscritta il 30/11/2026 sulla trascrizione del video. Nel video Elisa dice «aiutando a risolvere questi problemi»: nel testo è stato tolto (pubblicità sanitaria) e aggiunto il richiamo al pediatra.'
-  note_edoardo: ''
-- id: 2026-12-10-a
-  data: '2026-12-10'
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-07-a
+  data: '2026-12-07'
   ora: '18:00'
   canali:
   - instagram
@@ -141,13 +141,13 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: ''
-  note_edoardo: ''
-- id: 2026-12-14-a
-  data: '2026-12-14'
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-10-a
+  data: '2026-12-10'
   ora: '18:00'
   canali:
   - instagram
@@ -189,41 +189,13 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: ''
-  note_edoardo: ''
-- id: 2026-12-15-g
-  data: '2026-12-15'
-  ora: '18:00'
-  canali:
-  - instagram
-  - facebook
-  formato: foto
-  pilastro: Lo studio
-  obiettivo: Informare i pazienti
-  idea: Grafica · Chiusura per le feste. I giorni di chiusura dello studio e i contatti di Elisa, WhatsApp e telefono.
-  media:
-    lavorazione: grafica
-    sorgente: []
-    template: ''
-    testi_grafica: []
-    pronto: []
-  caption: |
-    [DA VERIFICARE: date di chiusura per le feste e contatti di Elisa]
-  hashtag:
-  - '#garfagnana'
-  - '#castelnuovodigarfagnana'
-  primo_commento: ''
-  alt_text: ''
-  stato: bozza
-  revisione:
-    esito: ''
-    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
-  note_edoardo: ''
-- id: 2026-12-17-a
-  data: '2026-12-17'
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-14-a
+  data: '2026-12-14'
   ora: '18:00'
   canali:
   - instagram
@@ -267,13 +239,41 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: ''
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-15-g
+  data: '2026-12-15'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: foto
+  pilastro: Lo studio
+  obiettivo: Informare i pazienti
+  idea: Grafica · Chiusura per le feste. I giorni di chiusura dello studio e i contatti di Elisa, WhatsApp e telefono.
+  media:
+    lavorazione: grafica
+    sorgente: []
+    template: ''
+    testi_grafica: []
+    pronto: []
+  caption: |
+    [DA VERIFICARE: date di chiusura per le feste e contatti di Elisa]
+  hashtag:
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: bozza
+  revisione:
+    esito: ''
+    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
   note_edoardo: ''
-- id: 2026-12-21-a
-  data: '2026-12-21'
+- id: 2026-12-17-a
+  data: '2026-12-17'
   ora: '18:00'
   canali:
   - instagram
@@ -313,41 +313,13 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: ''
-  note_edoardo: ''
-- id: 2026-12-24-g
-  data: '2026-12-24'
-  ora: '18:00'
-  canali:
-  - instagram
-  - facebook
-  formato: foto
-  pilastro: Lo studio
-  obiettivo: Informare i pazienti
-  idea: Grafica · Buon Natale. Gli auguri di Elisa ai pazienti e alle famiglie, nella grafica del brand.
-  media:
-    lavorazione: grafica
-    sorgente: []
-    template: ''
-    testi_grafica: []
-    pronto: []
-  caption: |
-    [DA SCRIVERE: auguri di Natale, da far approvare a Elisa]
-  hashtag:
-  - '#garfagnana'
-  - '#castelnuovodigarfagnana'
-  primo_commento: ''
-  alt_text: ''
-  stato: bozza
-  revisione:
-    esito: ''
-    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
-  note_edoardo: ''
-- id: 2026-12-28-a
-  data: '2026-12-28'
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-21-a
+  data: '2026-12-21'
   ora: '18:00'
   canali:
   - instagram
@@ -385,11 +357,77 @@ post:
   - '#castelnuovodigarfagnana'
   primo_commento: ''
   alt_text: ''
-  stato: pronto
+  stato: approvato
   revisione:
     esito: ok
     note: ''
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
+- id: 2026-12-24-g
+  data: '2026-12-24'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: foto
+  pilastro: Lo studio
+  obiettivo: Informare i pazienti
+  idea: Grafica · Buon Natale. Gli auguri di Elisa ai pazienti e alle famiglie, nella grafica del brand.
+  media:
+    lavorazione: grafica
+    sorgente: []
+    template: ''
+    testi_grafica: []
+    pronto: []
+  caption: |
+    [DA SCRIVERE: auguri di Natale, da far approvare a Elisa]
+  hashtag:
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: bozza
+  revisione:
+    esito: ''
+    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
   note_edoardo: ''
+- id: 2026-12-28-a
+  data: '2026-12-28'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Conoscere l'osteopatia
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: Reel VF · Vero o falso?. Miti e luoghi comuni sull'osteopatia, smontati uno alla volta.
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-vf.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-vf.mp4
+  caption: |
+    Vero o falso? Sei sicuro di sapere come funziona l'osteopatia? 🤔
+
+    Nel video smonto alcuni dei luoghi comuni più diffusi: il mal di schiena, gli "schiocchi", i neonati, il numero di sedute.
+
+    Guardalo fino alla fine e conta quante ne indovini. Scrivi il tuo punteggio nei commenti! 💬
+
+    📌 Condividilo con chi pensa ancora che l'osteopatia sia solo "crack".
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#osteopata'
+  - '#osteopatia'
+  - '#veroofalso'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: approvato
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: 'Ok di Edoardo in chat il 30/11/2026: «procedi a postare da domani»'
 - id: 2026-12-31-g
   data: '2026-12-31'
   ora: '18:00'
