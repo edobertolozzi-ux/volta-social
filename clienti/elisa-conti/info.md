@@ -9,7 +9,7 @@
 - Sito: un link canva.site sulla pagina Facebook [DA VERIFICARE l'indirizzo esatto]
 - Prenotazioni (come): WhatsApp e telefono
 - Facebook: pagina «Elisa Conti Fisioterapista», facebook.com/ElisaContiFisio (939 follower al 30/11/2026)
-- Instagram: [DA VERIFICARE il nome del profilo]
+- Instagram: @osteopata_conti.elisa (1.570 follower al 30/11/2026). Controllato il 30/11: usciti gli stessi reel di Facebook (1–9 e 11); mancano il 10 e «Vero o falso»
 
 ## Orari
 - Giorni di chiusura: [DA VERIFICARE]
