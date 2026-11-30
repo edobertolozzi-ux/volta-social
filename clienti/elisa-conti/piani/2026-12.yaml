@@ -1,0 +1,420 @@
+cliente: elisa-conti
+mese: 2026-12
+stato_piano: in_revisione
+aggiornato: '2026-11-30'
+strategia:
+  obiettivo_mese: Far conoscere Elisa a Castelnuovo e in Garfagnana con i reel già girati, uno alla volta, lunedì e giovedì alle 18
+  pilastri:
+  - nome: Conoscere l'osteopatia
+    perche: Toglie i dubbi di chi non è mai stato dall'osteopata
+  - nome: Bambini e neonati
+    perche: L'osteopatia pediatrica è la specialità che distingue Elisa in zona
+  - nome: Lo studio
+    perche: 'Avvisi e auguri: chiusure, riaperture, ricorrenze'
+  ricorrenze: []
+  note_per_edoardo: 'I reel sono già montati e sottotitolati: si caricano così come sono. Pubblicità sanitaria: niente promesse di risultato.'
+post:
+- id: 2026-12-03-a
+  data: '2026-12-03'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: Reel 10 · Perché portare il bambino dall'osteopata. Le ragioni che spingono i genitori a scegliere una valutazione osteopatica.
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-10.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-10.mp4
+  caption: |
+    Perché portare il tuo bambino dall'osteopata? 👶 È una domanda che mi fate spesso 👇
+
+    Con i più piccoli, da 0 a 12 mesi, valuto e tratto:
+    • i dismorfismi del cranio
+    • le asimmetrie posturali, per esempio quando usa di più un lato del corpo
+    • il torcicollo miogeno e le paralisi ostetriche
+    • le tappe del neurosviluppo, da seguire e incoraggiare
+    • i piccoli disturbi viscerali: difficoltà nella suzione, rigurgiti, reflusso, colichette, stitichezza, otiti ricorrenti
+
+    Attenzione però: non dobbiamo cercare per forza un problema in un bambino sano. Conta essere informati e sapere quando intervenire. E voi mamme siete delle ottime osservatrici.
+
+    Pediatra, ostetrica, terapista della neuro e psicomotricità, consulente dell'allattamento e osteopata: lavoriamo insieme per accompagnare la crescita del vostro bambino 💜
+
+    📌 Salvalo e condividilo con una futura mamma.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#osteopatiapediatrica'
+  - '#osteopatianeonatale'
+  - '#neonato'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: Descrizione riscritta il 30/11/2026 sulla trascrizione del video (quella del 27/10 seguiva un copione diverso).
+  note_edoardo: ''
+- id: 2026-12-07-a
+  data: '2026-12-07'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: Reel 12 · Il bambino piange spesso. Il pianto frequente del neonato e quando può valere la pena parlarne con l'osteopata.
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-12.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-12.mp4
+  caption: |
+    Il tuo bambino piange spesso e non sai perché? 😢
+
+    Durante il parto il corpo del neonato è sottoposto a forze importanti, che possono lasciare delle zone di tensione.
+
+    Per questo a volte il piccolo può avere:
+    🍼 difficoltà nella suzione
+    🌀 colichette
+    🌙 difficoltà nel sonno
+
+    Il trattamento osteopatico non è magia: è un lavoro manuale e delicato su queste zone, per aiutare il corpo del bambino a ritrovare equilibrio. E un bambino più sereno fa bene anche a mamma e papà.
+
+    Quando serve, è importante valutarlo nei primi sei mesi. Se il pianto ti sembra insolito, il primo riferimento resta sempre il pediatra 💜
+
+    📌 Salvalo e condividilo con una neomamma.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#neonato'
+  - '#neomamma'
+  - '#osteopatiapediatrica'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: 'Descrizione riscritta il 30/11/2026 sulla trascrizione del video. Nel video Elisa dice «aiutando a risolvere questi problemi»: nel testo è stato tolto (pubblicità sanitaria) e aggiunto il richiamo al pediatra.'
+  note_edoardo: ''
+- id: 2026-12-10-a
+  data: '2026-12-10'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: 'Reel 13 · Plagiocefalia e forma della testa. Testa piatta o asimmetrica nel neonato: cosa sono plagiocefalia e dismorfismi del cranio.'
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-13.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-13.mp4
+  caption: |
+    Il tuo bambino ha la testa un po' piatta da un lato? Non ignorarlo, ma niente panico 👇
+
+    I dismorfismi del cranio sono alterazioni della forma della testa. I più frequenti sono plagiocefalia, dolicocefalia e brachicefalia.
+
+    Il cranio del neonato è malleabile: le ossa non sono ancora fuse tra loro. Per questo la forma può cambiare per la posizione nella pancia, durante il parto o stando a lungo appoggiato sempre sullo stesso lato.
+
+    Non parliamo di estetica, ma di funzione e sviluppo. E non tutte le deformità sono uguali: alcune richiedono una valutazione del pediatra per escludere condizioni più rare.
+
+    Prima si capisce di cosa si tratta, meglio si può decidere cosa fare 💜
+
+    📌 Salvalo e condividilo con chi ha un neonato.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#plagiocefalia'
+  - '#osteopatiapediatrica'
+  - '#neonato'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: ''
+- id: 2026-12-14-a
+  data: '2026-12-14'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: 'Reel 14 · Reflusso del neonato. Rigurgiti e reflusso nei primi mesi: cosa sapere.'
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-14.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-14.mp4
+  caption: |
+    Il tuo bambino rigurgita dopo quasi ogni poppata? Non significa per forza che abbia un reflusso patologico 🍼
+
+    Nei neonati il rigurgito è molto frequente e spesso fisiologico, perché lo stomaco è ancora immaturo.
+
+    Qualche accorgimento utile:
+    • tenerlo in verticale per 20-30 minuti dopo la poppata
+    • poppate più frequenti e meno abbondanti
+    • fargli fare il ruttino durante e dopo la poppata
+    • non stringere troppo il pannolino
+
+    Non modificare però da solo la posizione in cui dorme il neonato.
+
+    Se fatica a mangiare, cresce poco, vomita molto, tossisce o respira con difficoltà, il riferimento è il pediatra.
+
+    Rigurgito non significa automaticamente malattia 💜
+
+    📌 Salvalo e condividilo con una neomamma.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#neonato'
+  - '#neomamma'
+  - '#osteopatiapediatrica'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: ''
+- id: 2026-12-15-g
+  data: '2026-12-15'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: foto
+  pilastro: Lo studio
+  obiettivo: Informare i pazienti
+  idea: Grafica · Chiusura per le feste. I giorni di chiusura dello studio e i contatti di Elisa, WhatsApp e telefono.
+  media:
+    lavorazione: grafica
+    sorgente: []
+    template: ''
+    testi_grafica: []
+    pronto: []
+  caption: |
+    [DA VERIFICARE: date di chiusura per le feste e contatti di Elisa]
+  hashtag:
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: bozza
+  revisione:
+    esito: ''
+    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
+  note_edoardo: ''
+- id: 2026-12-17-a
+  data: '2026-12-17'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: Reel 15 · Coliche neonatali. Le coliche del neonato e il ruolo che può avere l'osteopata.
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-15.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-15.mp4
+  caption: |
+    Coliche neonatali: cosa sono e come gestirle 👶
+
+    Sono episodi di pianto intenso che compaiono di solito tra le 2 e le 16 settimane di vita. Durano almeno 3 ore al giorno, per almeno 3 giorni a settimana. Non sono pericolose, ma sono molto stressanti per i genitori.
+
+    Come riconoscerle:
+    • pianto intenso e inconsolabile
+    • pancino duro e gonfio
+    • viso rosso
+    • pugni chiusi e gambe raccolte verso la pancia
+
+    Cosa puoi fare:
+    🤲 massaggio circolare sulla pancia
+    🍼 tenerlo in verticale dopo la poppata
+    💪 tenerlo a pancia in giù sul tuo avambraccio
+    🤍 contatto pelle a pelle e dondolio lento
+
+    Se il pianto ti sembra diverso dal solito o hai dubbi, confrontati sempre con il pediatra.
+
+    📌 Salvalo per i momenti più difficili.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#coliche'
+  - '#neonato'
+  - '#neomamma'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: ''
+- id: 2026-12-21-a
+  data: '2026-12-21'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: Reel 16 · Stitichezza del neonato. La stitichezza nei primi mesi di vita e cosa sapere.
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-16.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-16.mp4
+  caption: |
+    Il tuo neonato non fa la cacca tutti i giorni? Non significa per forza che sia stitico 👶
+
+    Nei primi mesi la frequenza cambia molto, anche in base all'alimentazione, al seno o artificiale. La vera stitichezza riguarda soprattutto la consistenza delle feci e la fatica a evacuarle.
+
+    Qualche aiuto delicato:
+    🤲 massaggio sulla pancia in senso orario, con olio tiepido
+    🦵 portare le gambine verso la pancia, una alla volta o insieme
+    🛁 bagnetto caldo
+    🤸 tummy time: la posizione a pancia in giù stimola l'intestino
+
+    Feci dure a palline, sforzo con pianto prolungato, pancia gonfia e tesa, più di 4-5 giorni senza evacuare o rifiuto della poppata: in questi casi senti il pediatra. E attenzione ai rimedi fai da te.
+
+    Prima di trattare un sintomo, bisogna capire perché è comparso 💜
+
+    📌 Salvalo e condividilo con una neomamma.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#neonato'
+  - '#neomamma'
+  - '#osteopatiapediatrica'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: ''
+- id: 2026-12-24-g
+  data: '2026-12-24'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: foto
+  pilastro: Lo studio
+  obiettivo: Informare i pazienti
+  idea: Grafica · Buon Natale. Gli auguri di Elisa ai pazienti e alle famiglie, nella grafica del brand.
+  media:
+    lavorazione: grafica
+    sorgente: []
+    template: ''
+    testi_grafica: []
+    pronto: []
+  caption: |
+    [DA SCRIVERE: auguri di Natale, da far approvare a Elisa]
+  hashtag:
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: bozza
+  revisione:
+    esito: ''
+    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
+  note_edoardo: ''
+- id: 2026-12-28-a
+  data: '2026-12-28'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Bambini e neonati
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: 'Reel 17 · Tummy time. Il tempo a pancia in giù: cos''è e perché è importante per il neonato.'
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-17.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-17.mp4
+  caption: |
+    Se hai un neonato, c'è una cosa semplice che puoi iniziare a fare già dalle prime settimane: il tummy time 👶
+
+    È il tempo che il bambino passa a pancia in giù. Rinforza i muscoli di collo e schiena, aiuta postura e movimento, stimola i sensi e aiuta a prevenire la plagiocefalia.
+
+    Come farlo:
+    👀 solo da sveglio e sempre con un adulto vicino
+    🤗 anche sul tuo petto o sul tuo avambraccio
+    🎶 con stimoli da guardare e ascoltare
+    ⏱️ pochi minuti all'inizio, poi sempre di più, senza forzare
+
+    Rispetta i suoi tempi e fallo diventare un momento di gioco con mamma e papà. Ogni minuto a pancia in giù è un passo verso nuove conquiste 💜
+
+    📌 Salvalo e condividilo con una neomamma.
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#tummytime'
+  - '#neonato'
+  - '#neomamma'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: ''
+- id: 2026-12-31-g
+  data: '2026-12-31'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: foto
+  pilastro: Lo studio
+  obiettivo: Informare i pazienti
+  idea: Grafica · Buon anno. Gli auguri per il 2027 con la data di riapertura dello studio.
+  media:
+    lavorazione: grafica
+    sorgente: []
+    template: ''
+    testi_grafica: []
+    pronto: []
+  caption: |
+    [DA VERIFICARE: data di riapertura dello studio]
+  hashtag:
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: bozza
+  revisione:
+    esito: ''
+    note: 'Grafica non ancora fatta: mancano kit grafico di Elisa e date.'
+  note_edoardo: ''

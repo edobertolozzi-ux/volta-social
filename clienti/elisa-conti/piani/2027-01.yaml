@@ -1,0 +1,54 @@
+cliente: elisa-conti
+mese: 2027-01
+stato_piano: in_revisione
+aggiornato: '2026-11-30'
+strategia:
+  obiettivo_mese: Far conoscere Elisa a Castelnuovo e in Garfagnana con i reel già girati, uno alla volta, lunedì e giovedì alle 18
+  pilastri:
+  - nome: Conoscere l'osteopatia
+    perche: Toglie i dubbi di chi non è mai stato dall'osteopata
+  - nome: Bambini e neonati
+    perche: L'osteopatia pediatrica è la specialità che distingue Elisa in zona
+  - nome: Lo studio
+    perche: 'Avvisi e auguri: chiusure, riaperture, ricorrenze'
+  ricorrenze: []
+  note_per_edoardo: 'I reel sono già montati e sottotitolati: si caricano così come sono. Pubblicità sanitaria: niente promesse di risultato.'
+post:
+- id: 2027-01-04-a
+  data: '2027-01-04'
+  ora: '18:00'
+  canali:
+  - instagram
+  - facebook
+  formato: reel
+  pilastro: Conoscere l'osteopatia
+  obiettivo: Far conoscere Elisa e portare richieste di valutazione
+  idea: Reel VF · Vero o falso?. Miti e luoghi comuni sull'osteopatia, smontati uno alla volta.
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - reel-vf.mp4
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social\reel-vf.mp4
+  caption: |
+    Vero o falso? Sei sicuro di sapere come funziona l'osteopatia? 🤔
+
+    Nel video smonto alcuni dei luoghi comuni più diffusi: il mal di schiena, gli "schiocchi", i neonati, il numero di sedute.
+
+    Guardalo fino alla fine e conta quante ne indovini. Scrivi il tuo punteggio nei commenti! 💬
+
+    📌 Condividilo con chi pensa ancora che l'osteopatia sia solo "crack".
+    📍 Castelnuovo di Garfagnana
+  hashtag:
+  - '#osteopata'
+  - '#osteopatia'
+  - '#veroofalso'
+  - '#garfagnana'
+  - '#castelnuovodigarfagnana'
+  primo_commento: ''
+  alt_text: ''
+  stato: pronto
+  revisione:
+    esito: ok
+    note: ''
+  note_edoardo: ''

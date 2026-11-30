@@ -1,0 +1,45 @@
+# Configurazione del cliente. Creata da scripts/nuovo_cliente.py, modificabile a mano.
+nome: "Elisa Conti Osteopata"
+slug: elisa-conti
+settore: benessere           # ristorazione | hotel | beauty | benessere | negozio | servizi | altro
+citta: "Castelnuovo di Garfagnana"
+attivo: true
+
+contatto:
+  referente: "Dott.ssa Elisa Conti"
+  telefono: ""               # [DA VERIFICARE]
+
+canali:
+  instagram: true
+  facebook: true             # pagina «Elisa Conti Fisioterapista» (facebook.com/ElisaContiFisio): i reel escono anche lì
+
+pubblicazione:
+  # Come per La Bolla: i post approvati si programmano in Meta Business Suite (Planner) dal browser Chrome
+  # con l'accesso di Edoardo. Una volta programmati, escono da soli alla data e all'ora del piano.
+  # scheduler.py (Upload-Post) non va usato finché non ci sono le chiavi.
+  metodo: meta_business_suite
+  scheduler_profilo: ""
+  facebook_page_id: ""
+  fuso_orario: Europe/Rome
+  # Video originali: sul PC, rinominati reel-01.mp4 … reel-17.mp4 e reel-vf.mp4
+  cartella_video_pc: 'C:\Users\stefa\OneDrive\Desktop\Elisa Conti - video social'
+
+frequenza:
+  post_settimana: 2          # lunedì e giovedì
+  story_settimana: 0
+  formati_preferiti: [reel, foto]
+  orari_preferiti: ["18:00"]
+  giorni_chiusura: []
+
+drive:
+  remote: drive
+  cartella: "VOLTA/Elisa Conti Osteopata"   # non usata: i video stanno sul PC
+
+ai:
+  tetto_mensile_eur: 5
+  video_ai_mese_max: 0
+
+approvazione:
+  email_report_cliente: ""
+
+note: "Pubblicità sanitaria: niente promesse di risultato, niente toni promozionali o suggestivi. Per i bambini il riferimento resta sempre il pediatra."
