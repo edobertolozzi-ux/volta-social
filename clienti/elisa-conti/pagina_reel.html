@@ -1,0 +1,244 @@
+<title>Reel di Elisa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Poppins:wght@500;600;700&display=swap">
+<style>
+/* Layout: banda viola del brand con la prossima uscita, poi una riga per reel: data a sinistra, video al centro, descrizione accanto con i due bottoni */
+:root{
+  --bg:#F5F3FC; --surface:#FFFFFF; --ink:#211A38; --ink-2:#3E3657; --muted:#655F7E; --line:#E4DEF4;
+  --violet:#7E4CEB; --violet-soft:#EEE7FE; --teal:#2A8AA1; --teal-soft:#DFF1F5;
+  --lime:#E6EE72; --lime-ink:#211A38; --on-accent:#FFFFFF;
+  --band:#7E4CEB; --band-ink:#FFFFFF; --wave:#2E8DA3; --band-chip:rgba(255,255,255,.15); --band-line:rgba(255,255,255,.38);
+  --f-display:"Poppins","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Nunito Sans","Segoe UI",Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14111D; --surface:#1D1929; --ink:#F0EDF9; --ink-2:#D6D0E8; --muted:#A49DBC; --line:#302A44;
+    --violet:#A88AFF; --violet-soft:#2A2147; --teal:#62C0D4; --teal-soft:#16313B;
+    --lime:#E6EE72; --lime-ink:#1A1526; --on-accent:#14111D;
+    --band:#4F2DB8; --band-ink:#FFFFFF; --wave:#22788C; --band-chip:rgba(255,255,255,.12); --band-line:rgba(255,255,255,.3);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14111D; --surface:#1D1929; --ink:#F0EDF9; --ink-2:#D6D0E8; --muted:#A49DBC; --line:#302A44;
+  --violet:#A88AFF; --violet-soft:#2A2147; --teal:#62C0D4; --teal-soft:#16313B;
+  --lime:#E6EE72; --lime-ink:#1A1526; --on-accent:#14111D;
+  --band:#4F2DB8; --band-ink:#FFFFFF; --wave:#22788C; --band-chip:rgba(255,255,255,.12); --band-line:rgba(255,255,255,.3);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+h1,h2,h3,p{margin:0}
+button{font:inherit;cursor:pointer;border:0}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+
+.band{background:var(--band);color:var(--band-ink);position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:var(--wave);right:-230px;top:-130px}
+@media (min-width:760px){ .band::before{width:560px;height:560px;right:-220px;top:-220px} }
+.band-in{position:relative;z-index:1;padding-block:32px 28px;display:grid;gap:12px}
+.eyebrow{font:600 .76rem/1 var(--f-display);letter-spacing:.14em;text-transform:uppercase}
+h1{font:700 clamp(1.9rem,6vw,3rem)/1.08 var(--f-display);text-wrap:balance;max-width:16ch}
+.hl{background:var(--lime);color:var(--lime-ink);padding:0 .14em;border-radius:.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.who{font-weight:700;max-width:46ch}
+.facts{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{background:var(--band-chip);border:1px solid var(--band-line);padding:6px 12px;border-radius:999px;font-size:.9rem;font-variant-numeric:tabular-nums}
+.facts b{font-weight:800}
+
+main{padding-block:24px 48px;display:grid;gap:36px}
+.stato{min-height:1.5em;font-size:.9rem;font-weight:700;color:var(--violet)}
+.section-title{font:600 1.4rem/1.2 var(--f-display);text-wrap:balance}
+.section-sub{color:var(--muted);max-width:62ch;margin-top:4px}
+.lista{display:grid;gap:16px;margin-top:16px}
+
+.reel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.reel.prossimo{border:2px solid var(--violet)}
+.reel.fatto{opacity:.62}
+.testa{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.data{font:700 1.15rem/1.2 var(--f-display);font-variant-numeric:tabular-nums}
+.badge{font:700 .74rem/1 var(--f-body);padding:5px 9px;border-radius:999px;background:var(--violet);color:var(--on-accent)}
+.badge.lime{background:var(--lime);color:var(--lime-ink)}
+.ora{font-size:.85rem;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.corpo{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:680px){ .corpo{grid-template-columns:200px minmax(0,1fr)} }
+.video{position:relative;aspect-ratio:9/16;max-width:100%;width:200px;background:var(--violet-soft);border-radius:12px;overflow:hidden;justify-self:center}
+.video img{width:100%;height:100%;object-fit:cover;display:block}
+.lato{min-width:0;display:grid;gap:12px;align-content:start}
+.lato h3{font:600 1.1rem/1.3 var(--f-display);text-wrap:balance}
+.dati{font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bottoni{display:flex;flex-wrap:wrap;gap:8px}
+.btn{background:var(--violet);color:var(--on-accent);border-radius:999px;padding:11px 18px;font-weight:800;font-size:.9rem}
+.btn.due{background:var(--teal)}
+.btn:disabled{opacity:.6;cursor:progress}
+.testo{white-space:pre-line;font-size:.92rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-height:15em;overflow:auto}
+.spunta{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:700;color:var(--ink-2)}
+.spunta input{width:20px;height:20px;accent-color:var(--violet)}
+
+.tabella{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:16px}
+.riga{display:grid;grid-template-columns:70px 64px minmax(0,1fr);gap:10px;padding:10px 16px;border-top:1px solid var(--line);font-size:.92rem;align-items:baseline}
+.riga:first-child{border-top:0}
+.riga .quando{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}
+.riga .num{font-weight:800;color:var(--teal)}
+.nota{border:1.5px dashed var(--violet);border-radius:18px;padding:16px 18px;max-width:640px;display:grid;gap:6px}
+.nota h3{font:600 1.02rem/1.25 var(--f-display)}
+.nota p{color:var(--ink-2)}
+</style>
+
+<header class="band">
+  <div class="wrap band-in">
+    <p class="eyebrow">Instagram e Facebook · dicembre 2026</p>
+    <h1>I reel di Elisa <span class="hl">da pubblicare</span></h1>
+    <p class="who">Dott.ssa Elisa Conti · Osteopata D.O. e Fisioterapista · Castelnuovo di Garfagnana</p>
+    <ul class="facts" aria-label="Riepilogo">
+      <li><b id="quanti">8</b> reel rimasti</li>
+      <li>Lunedì e giovedì, ore <b>18:00</b></li>
+      <li>Ultimo: <b id="ultimo"></b></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="t-fare">
+    <h2 class="section-title" id="t-fare">Il calendario</h2>
+    <p class="section-sub">Per ogni uscita: scarica il reel, copia la descrizione e incollala su Instagram. Quando l'hai pubblicato, metti la spunta.</p>
+    <p class="stato" id="stato" role="status" aria-live="polite"></p>
+    <div class="lista" id="lista"></div>
+  </section>
+
+  <section class="nota">
+    <h3>Qualità dei video</h3>
+    <p>Il bottone scarica il file originale, identico a quello mandato da Elisa: nessuna compressione. Gli stessi file sono sul computer, nella cartella «Elisa Conti - video social» sul Desktop.</p>
+  </section>
+
+  <section aria-labelledby="t-graf">
+    <h2 class="section-title" id="t-graf">Grafiche ancora da fare</h2>
+    <p class="section-sub">Erano nel calendario di ottobre ma non esistono: servono il logo di Elisa e le date di chiusura e riapertura dello studio.</p>
+    <div class="tabella" id="grafiche"></div>
+  </section>
+
+  <section aria-labelledby="t-usciti">
+    <h2 class="section-title" id="t-usciti">Già usciti</h2>
+    <p class="section-sub">Controllati sulla pagina Facebook di Elisa il 30 novembre.</p>
+    <div class="tabella" id="usciti"></div>
+  </section>
+</main>
+
+<script>
+const DATI = /*DATI*/null;
+const GIORNI = ["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"];
+const MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+const parse = (s) => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const bella = (s) => { const d = parse(s); const g = GIORNI[d.getDay()]; return g.charAt(0).toUpperCase() + g.slice(1) + " " + d.getDate() + " " + MESI[d.getMonth()]; };
+const mb = (n) => (n / 1048576).toLocaleString("it-IT", { maximumFractionDigits: 1 }) + " MB";
+const stato = document.getElementById("stato");
+const lista = document.getElementById("lista");
+
+// Le spunte restano solo su questo dispositivo.
+let fatti = {};
+try { fatti = JSON.parse(localStorage.getItem("elisa-fatti") || "{}"); } catch { fatti = {}; }
+const ricorda = () => { try { localStorage.setItem("elisa-fatti", JSON.stringify(fatti)); } catch {} };
+
+let downloads = null;
+const pronto = (async () => { try { downloads = await claude.use("downloads"); } catch { downloads = null; } })();
+const MESSAGGI = {
+  declined: "Download annullato.",
+  rate_limited: "C'è già una richiesta aperta: confermala o chiudila, poi riprova.",
+  too_large: "Il file è troppo grande per questo dispositivo.",
+  host_unavailable: "Questa app non può salvare file: apri la pagina dal browser o dal computer."
+};
+
+async function scarica(r, bottone) {
+  await pronto;
+  if (!downloads) { stato.textContent = "Qui non si può scaricare: apri la pagina su claude.ai."; return; }
+  bottone.disabled = true;
+  try {
+    stato.textContent = "Preparo il reel " + r.n + "…";
+    const parti = [];
+    for (let i = 1; i <= r.pezzi; i++) {
+      stato.textContent = "Preparo il reel " + r.n + " (" + i + " di " + r.pezzi + ")…";
+      const risposta = await fetch("pezzi/" + r.f + "." + i + ".mp4");
+      if (!risposta.ok) throw new Error("manca");
+      parti.push(await risposta.arrayBuffer());
+    }
+    const intero = new Blob(parti, { type: "video/mp4" });
+    if (intero.size !== r.peso) throw new Error("incompleto");
+    await downloads.save({ filename: "elisa-reel-" + r.f.replace("reel-", "") + ".mp4", data: intero });
+    stato.textContent = "Scaricato il reel " + r.n + ".";
+  } catch (e) {
+    stato.textContent = MESSAGGI[e && e.code] || "Non è riuscito: riprova tra poco.";
+  }
+  bottone.disabled = false;
+}
+
+function segnaProssimo() {
+  let trovato = false;
+  lista.querySelectorAll(".reel").forEach((el) => {
+    const fatto = !!fatti[el.dataset.f];
+    el.classList.toggle("fatto", fatto);
+    const primo = !fatto && !trovato;
+    if (primo) trovato = true;
+    el.classList.toggle("prossimo", primo);
+    el.querySelector(".badge.lime").hidden = !primo;
+  });
+  const rimasti = DATI.reel.filter((r) => !fatti[r.f]);
+  document.getElementById("quanti").textContent = rimasti.length;
+}
+
+DATI.reel.forEach((r, i) => {
+  const el = document.createElement("article");
+  el.className = "reel";
+  el.dataset.f = r.f;
+  el.innerHTML =
+    '<div class="testa"><span class="data"></span><span class="ora">ore ' + r.ora + '</span>' +
+    '<span class="badge"></span><span class="badge lime" hidden>Prossima uscita</span></div>' +
+    '<div class="corpo"><div class="video"><img alt="" loading="lazy"></div>' +
+    '<div class="lato"><div><h3></h3><p class="dati"></p></div>' +
+    '<div class="bottoni"><button class="btn" type="button">Scarica il reel</button><button class="btn due" type="button">Copia la descrizione</button></div>' +
+    '<p class="testo"></p>' +
+    '<label class="spunta"><input type="checkbox" id="fatto-' + r.f + '"> Pubblicato</label></div></div>';
+  el.querySelector(".data").textContent = bella(r.d);
+  el.querySelector(".badge").textContent = r.n === "V/F" ? "Reel · Vero o falso" : "Reel " + r.n;
+  el.querySelector("h3").textContent = r.t;
+  el.querySelector(".dati").textContent = [r.dur ? "Dura " + r.dur : "", r.peso ? mb(r.peso) : ""].filter(Boolean).join(" · ");
+  const testo = el.querySelector(".testo");
+  testo.textContent = r.testo;
+  const img = el.querySelector("img");
+  img.src = "video/" + r.f + ".jpg";
+  img.alt = "Fotogramma del reel " + r.n;
+  const [bScarica, bCopia] = el.querySelectorAll(".btn");
+  bScarica.addEventListener("click", () => scarica(r, bScarica));
+  bCopia.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(r.testo); bCopia.textContent = "Copiata"; }
+    catch {
+      const range = document.createRange(); range.selectNodeContents(testo);
+      const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      bCopia.textContent = "Testo selezionato: copialo";
+    }
+    setTimeout(() => (bCopia.textContent = "Copia la descrizione"), 2500);
+  });
+  const spunta = el.querySelector("input");
+  spunta.checked = !!fatti[r.f];
+  spunta.addEventListener("change", () => { fatti[r.f] = spunta.checked; ricorda(); segnaProssimo(); });
+  lista.append(el);
+});
+segnaProssimo();
+if (DATI.reel.length) document.getElementById("ultimo").textContent = bella(DATI.reel[DATI.reel.length - 1].d).toLowerCase();
+
+
+function righe(id, voci) {
+  const box = document.getElementById(id);
+  for (const [quando, num, titolo] of voci) {
+    const riga = document.createElement("div");
+    riga.className = "riga";
+    for (const [classe, valore] of [["quando", quando], ["num", num], ["", titolo]]) {
+      const s = document.createElement("span"); if (classe) s.className = classe; s.textContent = valore; riga.append(s);
+    }
+    box.append(riga);
+  }
+}
+righe("usciti", DATI.usciti.map(([q, n, t]) => [q, "Reel " + n, t]));
+righe("grafiche", DATI.grafiche.map((g) => { const d = parse(g.d); return [d.getDate() + " " + MESI[d.getMonth()].slice(0, 3), "Grafica", g.t]; }));
+</script>
