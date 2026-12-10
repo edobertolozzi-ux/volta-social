@@ -59,10 +59,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che presenta i prodotti Opificio Emiliano usati nei rituali"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-05-a"
   data: "2027-01-05"
   ora: "19:00"
@@ -109,10 +109,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#garfagnana"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla con tre cose che in Bolla non si trovano, perché ogni trattamento è su misura"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-08-a"
   data: "2027-01-08"
   ora: "19:00"
@@ -155,10 +155,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Sara, seduta sul lettino della cabina in penombra, spiega che La Bolla è anche per gli uomini"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-10-a"
   data: "2027-01-10"
   ora: "19:00"
@@ -197,9 +197,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#toscana"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che mostra come il benessere in Bolla arrivi anche al corpo"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-12-a"
   data: "2027-01-12"
@@ -243,9 +243,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#borgoamozzano", "#valledelserchio", "#mediavalledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Sara, seduta su una poltrona verde davanti alla parete in pietra a vista, racconta com'è nata La Bolla"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-15-a"
   data: "2027-01-15"
@@ -289,9 +289,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio"]
   primo_commento: ""
   alt_text: "Sara, titolare di La Bolla, racconta in un'intervista cosa mancava nel salone classico"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-19-a"
   data: "2027-01-19"
@@ -335,9 +335,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Sara, titolare di La Bolla, racconta in un'intervista perché ha voluto uno spazio separato e intimo"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-22-a"
   data: "2027-01-22"
@@ -377,9 +377,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#garfagnana"]
   primo_commento: ""
   alt_text: "Sara, titolare di La Bolla, racconta in un'intervista come nasce un percorso su misura"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-26-a"
   data: "2027-01-26"
@@ -419,9 +419,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Sara, titolare di La Bolla, spiega in un'intervista perché la cura dei capelli parte dalla cute"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-01-29-a"
   data: "2027-01-29"
@@ -461,7 +461,7 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#toscana"]
   primo_commento: ""
   alt_text: "Sara, titolare di La Bolla, racconta in un'intervista come vorrebbe che si sentisse chi esce dalla Bolla"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

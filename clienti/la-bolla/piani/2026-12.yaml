@@ -632,10 +632,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che presenta i quattro rituali per cute e capelli tra lavatesta, massaggi e luce soffusa"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-17-a"
   data: "2026-12-17"
   ora: "19:00"
@@ -674,10 +674,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla in cui si spiega il tricovisore, lo strumento che osserva da vicino cute e capelli"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-20-a"
   data: "2026-12-20"
   ora: "19:00"
@@ -724,10 +724,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#mediavalledelserchio"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che smonta tre false credenze comuni sulla cura dei capelli"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-26-a"
   data: "2026-12-26"
   ora: "19:00"
@@ -766,10 +766,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla sulla caduta stagionale dei capelli in inverno e sull'analisi della cute"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-29-a"
   data: "2026-12-29"
   ora: "19:00"
@@ -812,7 +812,7 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#toscana"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che mette a confronto i tanti prodotti comprati a caso con un trattamento mirato"
-  stato: pronto
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-11", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}

@@ -53,9 +53,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#sanvalentino", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che propone un rituale come regalo di San Valentino"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2027-02-11-a"
   data: "2027-02-11"
@@ -95,7 +95,7 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Video verticale girato a La Bolla che propone un rituale come regalo per l'anniversario"
-  stato: pronto
+  stato: approvato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Approvato l'11/12. Da programmare a mano su Business Suite quando la data è entro 29 giorni (limite di Meta)."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
