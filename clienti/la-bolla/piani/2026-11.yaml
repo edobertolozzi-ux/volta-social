@@ -96,9 +96,9 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Il salone La Bolla: pietra a vista, specchio dorato e la parrucchiera al lavoro su una cliente seduta davanti allo specchio"
-  stato: approvato
+  stato: pubblicato
   revisione: {esito: "", note: ""}
-  note_edoardo: "28/11: anticipato a domenica 29/11 su richiesta di Edoardo"
+  note_edoardo: "Uscito il 29/11 alle 19:00 su Facebook e Instagram (1.498 visualizzazioni al 10/12). Programmato a mano da Business Suite."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2026-11-29-b"
   data: "2026-11-29"
@@ -121,7 +121,7 @@ post:
   hashtag: []
   primo_commento: ""
   alt_text: "Il salone La Bolla con la pietra a vista e lo specchio dorato"
-  stato: approvato
+  stato: scartato
   revisione: {esito: "", note: ""}
-  note_edoardo: "28/11: anticipato a domenica 29/11 su richiesta di Edoardo"
+  note_edoardo: "Non programmato: il collegamento a Chrome si è interrotto il 28/11. Data passata, da recuperare nel nuovo calendario."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

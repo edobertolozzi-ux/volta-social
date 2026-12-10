@@ -27,7 +27,7 @@ strategia:
 post:
   # ------------------------------------------------------------ 1 dicembre
 - id: "2026-12-03-a"
-  data: "2026-12-03"
+  data: "2026-12-11"
   ora: "19:00"
   canali: [instagram, facebook]
   formato: foto
@@ -84,10 +84,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio"]
   primo_commento: ""
   alt_text: "Mani che massaggiano la testa di una donna sdraiata al lavatesta, a occhi chiusi, in luce calda"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  note_edoardo: "10/12: saltato, ripianificato il 11/12 (post saltati in fila, decisione di Edoardo)"
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-03-b"
   data: "2026-12-03"
   ora: "19:05"
@@ -109,13 +109,13 @@ post:
   hashtag: []
   primo_commento: ""
   alt_text: "Mani che massaggiano la testa di una donna al lavatesta"
-  stato: approvato
+  stato: scartato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Non programmato: il collegamento a Chrome si è interrotto il 28/11. Data passata, da recuperare nel nuovo calendario."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-05-a"
-  data: "2026-12-05"
-  ora: "12:30"
+  data: "2026-12-12"
+  ora: "19:00"
   canali: [instagram, facebook]
   formato: foto
   pilastro: "Il tempo in Bolla"
@@ -165,10 +165,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Una donna sdraiata a occhi chiusi mentre due mani le massaggiano il viso con una pietra di giada"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  note_edoardo: "10/12: saltato, ripianificato il 12/12 (post saltati in fila, decisione di Edoardo)"
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-05-b"
   data: "2026-12-05"
   ora: "19:05"
@@ -190,12 +190,12 @@ post:
   hashtag: []
   primo_commento: ""
   alt_text: "Massaggio al viso con una pietra di giada"
-  stato: approvato
+  stato: scartato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Non programmato: il collegamento a Chrome si è interrotto il 28/11. Data passata, da recuperare nel nuovo calendario."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-09-a"
-  data: "2026-12-09"
+  data: "2026-12-13"
   ora: "19:00"
   canali: [instagram, facebook]
   formato: foto
@@ -246,10 +246,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#mediavalledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Mani che massaggiano la gamba e il piede di una persona sdraiata sul lettino, coperta da un telo caldo"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  note_edoardo: "10/12: saltato, ripianificato il 13/12 (post saltati in fila, decisione di Edoardo)"
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-09-b"
   data: "2026-12-09"
   ora: "19:05"
@@ -271,13 +271,13 @@ post:
   hashtag: []
   primo_commento: ""
   alt_text: "Massaggio a gamba e piede sul lettino"
-  stato: approvato
+  stato: scartato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
+  note_edoardo: "Non programmato: il collegamento a Chrome si è interrotto il 28/11. Data passata, da recuperare nel nuovo calendario."
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-12-a"
-  data: "2026-12-12"
-  ora: "12:30"
+  data: "2026-12-14"
+  ora: "19:00"
   canali: [instagram, facebook]
   formato: foto
   pilastro: "Il tempo in Bolla"
@@ -343,10 +343,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio"]
   primo_commento: ""
   alt_text: "Mani che lavano con la schiuma i capelli di una donna sdraiata al lavatesta, a occhi chiusi"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
-  note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  note_edoardo: "10/12: saltato, ripianificato il 14/12 (post saltati in fila, decisione di Edoardo)"
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-12-b"
   data: "2026-12-12"
   ora: "19:05"
@@ -424,10 +424,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#toscana"]
   primo_commento: ""
   alt_text: "Una donna avvolta in un telo riposa sul lettino accanto al lavatesta, nella penombra della cabina"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-16-b"
   data: "2026-12-16"
   ora: "19:05"
@@ -455,7 +455,7 @@ post:
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-19-a"
   data: "2026-12-19"
-  ora: "12:30"
+  ora: "19:00"
   canali: [instagram, facebook]
   formato: foto
   pilastro: "Come si regala"
@@ -491,10 +491,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "Mani che massaggiano con cura la mano di una persona sdraiata sul lettino"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-19-b"
   data: "2026-12-19"
   ora: "19:05"
@@ -558,10 +558,10 @@ post:
   hashtag: ["#labollahairspa", "#hairspa", "#regalidinatale", "#idearegalo", "#borgoamozzano", "#valledelserchio", "#lucca"]
   primo_commento: ""
   alt_text: "La cascata d'acqua del lavatesta scende sui capelli scuri di una donna sdraiata a occhi chiusi"
-  stato: approvato
+  stato: programmato
   revisione: {esito: "", note: ""}
   note_edoardo: ""
-  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  scheduler: {job_id: "", request_id: "", programmato_il: "2026-12-10", canali_job: [instagram, facebook], piattaforme: {instagram: in coda, facebook: in coda}, tentativi: [], url: "", errore: ""}
 - id: "2026-12-23-b"
   data: "2026-12-23"
   ora: "19:05"
