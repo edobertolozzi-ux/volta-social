@@ -1,0 +1,467 @@
+cliente: la-bolla
+mese: "2027-01"
+stato_piano: bozza
+aggiornato: "2026-12-10"
+
+strategia:
+  obiettivo_mese: "Far capire cos'è una hair spa e portare alla prima analisi della cute; nella seconda metà del mese far conoscere Sara con la serie «Sara racconta La Bolla»"
+  pilastri:
+  - nome: "Spiegare la hair spa"
+    perche: "Reel brevi in cui si smontano dubbi e luoghi comuni: tricovisore, prodotti, uomini, corpo. Tolgono le obiezioni prima della prenotazione"
+  - nome: "Sara racconta La Bolla"
+    perche: "Sei puntate di intervista a Sara (12-29 gennaio): la persona dietro La Bolla crea fiducia più di qualsiasi slogan"
+  ricorrenze:
+  - data: "2027-01-06"
+    nome: "Epifania"
+    uso: "Fine della vendita dei rituali di Natale; i voucher ricevuti valgono fino al 31/03/2027"
+  note_per_edoardo: "1) Tutti i post sono reel già montati (video nella cartella del desktop «La Bolla - video social»): manca solo l'ok alle caption. 2) Il 10/01 è domenica: il reel esce lo stesso, ma la caption non invita a venire «oggi». 3) Vendita di Natale fino al 6/01: se vuoi un ultimo richiamo il 3 o 4 gennaio va aggiunto a parte. 4) Nei reel 7 e 8 niente nomi, durate o prezzi dei trattamenti, come deciso il 10/12."
+
+post:
+- id: "2027-01-02-a"
+  data: "2027-01-02"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "I prodotti che usiamo: Opificio Emiliano e il Lievito di Meyen"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\12) Opicio Emiliano Prodotti.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\12) Opicio Emiliano Prodotti.mp4
+  caption: |
+    Non scegliamo mai un prodotto a caso.
+
+    Quando lavoriamo sui tuoi capelli usiamo Opificio Emiliano: un marchio italiano di prodotti naturali, che lavora solo con i saloni. Ci permette di trovare il prodotto più adatto a ogni cliente.
+
+    Nei loro prodotti c'è il Lievito di Meyen, una formula brevettata che è solo loro: dallo shampoo al colore, dà più lucentezza, morbidezza e idratazione a cute e capelli.
+
+    Per noi prendersi cura dei capelli vuol dire sapere cosa usiamo, e perché. 🌿
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Non scegliamo mai un prodotto a caso.
+
+    Quando lavoriamo sui tuoi capelli usiamo Opificio Emiliano: un marchio italiano di prodotti naturali, che lavora solo con i saloni. Ci permette di trovare il prodotto più adatto a ogni cliente.
+
+    Nei loro prodotti c'è il Lievito di Meyen, una formula brevettata che è solo loro: dallo shampoo al colore, dà più lucentezza, morbidezza e idratazione a cute e capelli.
+
+    Per noi prendersi cura dei capelli vuol dire sapere cosa usiamo, e perché. 🌿
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadeicapelli #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che presenta i prodotti Opificio Emiliano usati nei rituali"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-05-a"
+  data: "2027-01-05"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "«Non prenotare in Bolla se cerchi queste tre cose»: il trattamento si costruisce su di te"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\10) trattamento su misura.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\10) trattamento su misura.mp4
+  caption: |
+    Non prenotare in Bolla se cerchi queste tre cose.
+
+    Un lavaggio veloce mentre guardi il telefono: qui non lo trovi.
+
+    Tutto e subito: la cute si rieduca in un percorso, non in un pomeriggio.
+
+    Lo stesso trattamento della tua amica: il tuo lo costruiamo insieme, dopo aver visto la tua cute.
+
+    La Bolla è per chi ha deciso di smettere di tamponare e iniziare a prendersi cura di sé. Se sei tu, sai cosa fare.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Non prenotare in Bolla se cerchi queste tre cose.
+
+    Un lavaggio veloce mentre guardi il telefono: qui non lo trovi.
+
+    Tutto e subito: la cute si rieduca in un percorso, non in un pomeriggio.
+
+    Lo stesso trattamento della tua amica: il tuo lo costruiamo insieme, dopo aver visto la tua cute.
+
+    La Bolla è per chi ha deciso di smettere di tamponare e iniziare a prendersi cura di sé. Se sei tu, sai cosa fare.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #valledelserchio
+  hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#garfagnana"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla con tre cose che in Bolla non si trovano, perché ogni trattamento è su misura"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-08-a"
+  data: "2027-01-08"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "La Bolla è anche per gli uomini: la cute prima di tutto, come prevenzione"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\7) La bolla è anche da uomo.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\7) La bolla è anche da uomo.mp4
+  caption: |
+    Sì, La Bolla è anche per gli uomini. Anzi, soprattutto.
+
+    Diradamento, prurito, cute grassa, forfora sulle spalle: sono i motivi per cui gli uomini ci scrivono di più. E quelli per cui prenotano di meno, perché «spa» suona come una cosa da donne.
+
+    In realtà l'analisi della cute è pensata come prevenzione, non come rimedio. Niente piega, niente colore: solo la tua cute, uno spazio riservato e un po' di tempo per te, in totale relax.
+
+    Se ti sei riconosciuto, il primo passo è semplice.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Sì, La Bolla è anche per gli uomini. Anzi, soprattutto.
+
+    Diradamento, prurito, cute grassa, forfora sulle spalle: sono i motivi per cui gli uomini ci scrivono di più. E quelli per cui prenotano di meno, perché «spa» suona come una cosa da donne.
+
+    In realtà l'analisi della cute è pensata come prevenzione, non come rimedio. Niente piega, niente colore: solo la tua cute, uno spazio riservato e un po' di tempo per te, in totale relax.
+
+    Se ti sei riconosciuto, il primo passo è semplice.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadellacute #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Sara, seduta sul lettino della cabina in penombra, spiega che La Bolla è anche per gli uomini"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-10-a"
+  data: "2027-01-10"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "In Bolla non solo capelli: ci sono anche rituali dedicati al corpo"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\8) anche trattamento corpo.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\8) anche trattamento corpo.mp4
+  caption: |
+    Solo capelli? Non proprio.
+
+    Pensavi di aver prenotato un trattamento per i capelli, e invece in Bolla il benessere va oltre la cute. Abbiamo pensato anche a rituali dedicati al corpo: per rallentare, sciogliere la tensione e trasformare il tempo che passi qui in un vero momento per te.
+
+    Entri per prenderti cura dei tuoi capelli. Esci dopo esserti presa cura anche di te. 🌿
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Solo capelli? Non proprio.
+
+    Pensavi di aver prenotato un trattamento per i capelli, e invece in Bolla il benessere va oltre la cute. Abbiamo pensato anche a rituali dedicati al corpo: per rallentare, sciogliere la tensione e trasformare il tempo che passi qui in un vero momento per te.
+
+    Entri per prenderti cura dei tuoi capelli. Esci dopo esserti presa cura anche di te. 🌿
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #valledelserchio
+  hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#toscana"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che mostra come il benessere in Bolla arrivi anche al corpo"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-12-a"
+  data: "2027-01-12"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Sara racconta La Bolla"
+  obiettivo: "Fiducia e conoscenza di Sara"
+  idea: "Sara racconta com'è nata La Bolla: da una stanzina nel salone a «una spa per i capelli, un privè»"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-1.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-1.mp4
+  caption: |
+    Tutto è cominciato da una stanzina.
+
+    «L'idea ce l'avevo già: volevo farla nel mio salone, in una piccola stanza, arrangiandomi in qualche modo. Ma sentivo che non sarebbe stata la stessa cosa.»
+
+    Poi Sara ha incontrato la ragazza che lavora ancora oggi con lei, e in quel locale l'idea ha trovato casa: «Una spa per i capelli, un privè, dove chi entra si senta in uno stato di pace, ma anche di bellezza.»
+
+    Così è nata La Bolla. È la prima puntata di «Sara racconta La Bolla». 🤍
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Tutto è cominciato da una stanzina.
+
+    «L'idea ce l'avevo già: volevo farla nel mio salone, in una piccola stanza, arrangiandomi in qualche modo. Ma sentivo che non sarebbe stata la stessa cosa.»
+
+    Poi Sara ha incontrato la ragazza che lavora ancora oggi con lei, e in quel locale l'idea ha trovato casa: «Una spa per i capelli, un privè, dove chi entra si senta in uno stato di pace, ma anche di bellezza.»
+
+    Così è nata La Bolla. È la prima puntata di «Sara racconta La Bolla». 🤍
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#borgoamozzano", "#valledelserchio", "#mediavalledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Sara, seduta su una poltrona verde davanti alla parete in pietra a vista, racconta com'è nata La Bolla"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-15-a"
+  data: "2027-01-15"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Sara racconta La Bolla"
+  obiettivo: "Fiducia e conoscenza di Sara"
+  idea: "Sara: cosa mancava nel salone classico e perché in Bolla si guarda prima la cute"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-2.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-2.mp4
+  caption: |
+    Cosa mancava, in un salone classico?
+
+    «Secondo me mancava qualcosa», racconta Sara. Il tempo e gli strumenti per guardare da vicino cute e capelli, accorgersi di quello che non va e prevenire i danni, prima che arrivino.
+
+    In Bolla lavoriamo così: con strumenti che dal parrucchiere classico di solito non ci sono, per dare più salute al capello.
+
+    Il capello non si taglia. Si cura.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Cosa mancava, in un salone classico?
+
+    «Secondo me mancava qualcosa», racconta Sara. Il tempo e gli strumenti per guardare da vicino cute e capelli, accorgersi di quello che non va e prevenire i danni, prima che arrivino.
+
+    In Bolla lavoriamo così: con strumenti che dal parrucchiere classico di solito non ci sono, per dare più salute al capello.
+
+    Il capello non si taglia. Si cura.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #valledelserchio
+  hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio"]
+  primo_commento: ""
+  alt_text: "Sara, titolare di La Bolla, racconta in un'intervista cosa mancava nel salone classico"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-19-a"
+  data: "2027-01-19"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Sara racconta La Bolla"
+  obiettivo: "Fiducia e conoscenza di Sara"
+  idea: "Sara: uno spazio separato e intimo, «come un abbraccio», per rallentare"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-3.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-3.mp4
+  caption: |
+    Fuori, tutto corre. Qui ci si ferma.
+
+    «Uno spazio separato e più intimo dà una sensazione di accoglienza, come un abbraccio.» Per Sara la Bolla è questo: capelli più belli, una cute più sana, e sentirti coccolata.
+
+    «Uscire un po' da questo mondo sempre di fretta, sempre veloce, e prendersi il giusto spazio per fermarsi un attimo e rallentare.»
+
+    Ti aspettiamo in Bolla, senza fretta. 🕯️
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Fuori, tutto corre. Qui ci si ferma.
+
+    «Uno spazio separato e più intimo dà una sensazione di accoglienza, come un abbraccio.» Per Sara la Bolla è questo: capelli più belli, una cute più sana, e sentirti coccolata.
+
+    «Uscire un po' da questo mondo sempre di fretta, sempre veloce, e prendersi il giusto spazio per fermarsi un attimo e rallentare.»
+
+    Ti aspettiamo in Bolla, senza fretta. 🕯️
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Sara, titolare di La Bolla, racconta in un'intervista perché ha voluto uno spazio separato e intimo"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-22-a"
+  data: "2027-01-22"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Sara racconta La Bolla"
+  obiettivo: "Fiducia e conoscenza di Sara"
+  idea: "Sara: un servizio personalizzato, strumenti diversi e un percorso su misura con il mantenimento a casa"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-4.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-4.mp4
+  caption: |
+    Il mondo si ferma, per un po'.
+
+    «Qui puoi dare un servizio diverso, più personalizzato: anche una coccola in più, un momento di relax e di tranquillità, dove il mondo si ferma.» Così Sara racconta la differenza della Bolla.
+
+    Si lavora con strumenti che un parrucchiere classico usa di rado. Poi costruiamo insieme un percorso su misura per te, con un mantenimento da seguire a casa tra un appuntamento e l'altro.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Il mondo si ferma, per un po'.
+
+    «Qui puoi dare un servizio diverso, più personalizzato: anche una coccola in più, un momento di relax e di tranquillità, dove il mondo si ferma.» Così Sara racconta la differenza della Bolla.
+
+    Si lavora con strumenti che un parrucchiere classico usa di rado. Poi costruiamo insieme un percorso su misura per te, con un mantenimento da seguire a casa tra un appuntamento e l'altro.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadeicapelli #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#garfagnana"]
+  primo_commento: ""
+  alt_text: "Sara, titolare di La Bolla, racconta in un'intervista come nasce un percorso su misura"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-26-a"
+  data: "2027-01-26"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Sara racconta La Bolla"
+  obiettivo: "Fiducia e conoscenza di Sara"
+  idea: "Sara: si parte dalla cute, come una pianta annaffiata bene"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-5.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-5.mp4
+  caption: |
+    Una cute curata è come una pianta annaffiata bene.
+
+    È l'esempio che Sara fa sempre: «Se una pianta viene annaffiata bene, con costanza, è bella, verde, piena di fiori. Con i capelli è uguale.»
+
+    Per questo in Bolla si parte dalla cute: «Se curiamo bene la cute, abbiamo un capello più bello e più sano.» Con i prodotti giusti e un po' di costanza, cute e capelli restano in equilibrio. 🌿
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Una cute curata è come una pianta annaffiata bene.
+
+    È l'esempio che Sara fa sempre: «Se una pianta viene annaffiata bene, con costanza, è bella, verde, piena di fiori. Con i capelli è uguale.»
+
+    Per questo in Bolla si parte dalla cute: «Se curiamo bene la cute, abbiamo un capello più bello e più sano.» Con i prodotti giusti e un po' di costanza, cute e capelli restano in equilibrio. 🌿
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadellacute #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Sara, titolare di La Bolla, spiega in un'intervista perché la cura dei capelli parte dalla cute"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-01-29-a"
+  data: "2027-01-29"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Sara racconta La Bolla"
+  obiettivo: "Fiducia e conoscenza di Sara"
+  idea: "Sara: come vorrebbe che uscisse ogni cliente dalla Bolla"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-6.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\A-6.mp4
+  caption: |
+    Come si esce dalla Bolla?
+
+    L'abbiamo chiesto a Sara, nell'ultima puntata della serie. «Vorrei che chi esce dalla Bolla si sentisse leggera. Con dei bellissimi capelli e una cute ben curata, certo, ma anche con una sensazione dentro: leggera, rilassata, con un pizzico di energia.»
+
+    È quello che cerchiamo ogni volta, con calma, su appuntamento dal martedì al sabato. 💧
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Come si esce dalla Bolla?
+
+    L'abbiamo chiesto a Sara, nell'ultima puntata della serie. «Vorrei che chi esce dalla Bolla si sentisse leggera. Con dei bellissimi capelli e una cute ben curata, certo, ma anche con una sensazione dentro: leggera, rilassata, con un pizzico di energia.»
+
+    È quello che cerchiamo ogni volta, con calma, su appuntamento dal martedì al sabato. 💧
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#toscana"]
+  primo_commento: ""
+  alt_text: "Sara, titolare di La Bolla, racconta in un'intervista come vorrebbe che si sentisse chi esce dalla Bolla"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

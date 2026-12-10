@@ -1,0 +1,63 @@
+cliente: la-bolla
+mese: "2027-05"
+stato_piano: bozza
+aggiornato: "2026-12-10"
+
+strategia:
+  obiettivo_mese: "Vendere rituali come regalo per la Festa della mamma (domenica 9 maggio 2027)"
+  pilastri:
+  - nome: "Ricorrenze da regalare"
+    perche: "Il regalo per la mamma: non un oggetto ma un momento di pace, voucher via email anche la mattina del 9 maggio"
+  ricorrenze:
+  - data: "2027-05-09"
+    nome: "Festa della mamma"
+    uso: "Reel il 2/05, una settimana prima"
+  note_per_edoardo: "1) Un solo reel nel mese: il resto del piano è da costruire. 2) Chiedere a Sara se per la Festa della mamma attiva una proposta dedicata (sul sito è prevista)."
+
+post:
+- id: "2027-05-02-a"
+  data: "2027-05-02"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Ricorrenze da regalare"
+  obiettivo: "Vendita voucher online"
+  idea: "Festa della mamma (9 maggio): regalale il tempo che dimentica di concedersi"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\16) Festa della Mamma.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\16) Festa della Mamma.mp4
+  caption: |
+    Quando è stata l'ultima volta che tua mamma si è presa del tempo solo per sé?
+
+    Una mamma dedica gran parte delle sue giornate agli altri. Quest'anno sorprendila con qualcosa di diverso: non un oggetto, ma un momento di pace.
+
+    In Bolla ogni rituale è pensato per ritrovare benessere e leggerezza, per cute e capelli, in uno spazio intimo e raccolto. Lo scegli dal sito in un minuto e le arriva via email, anche la mattina del 9 maggio.
+
+    Regalale il tempo che spesso dimentica di concedersi. 🤍
+
+    Regala un rituale: link in bio.
+  caption_facebook: |
+    Quando è stata l'ultima volta che tua mamma si è presa del tempo solo per sé?
+
+    Una mamma dedica gran parte delle sue giornate agli altri. Quest'anno sorprendila con qualcosa di diverso: non un oggetto, ma un momento di pace.
+
+    In Bolla ogni rituale è pensato per ritrovare benessere e leggerezza, per cute e capelli, in uno spazio intimo e raccolto. Lo scegli dal sito in un minuto e le arriva via email, anche la mattina del 9 maggio.
+
+    Regalale il tempo che spesso dimentica di concedersi. 🤍
+
+    Regala un rituale: https://labollahairspa.it/regala
+
+    #labollahairspa #festadellamamma #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#festadellamamma", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che propone un rituale come regalo per la Festa della mamma"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

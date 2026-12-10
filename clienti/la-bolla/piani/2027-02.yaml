@@ -1,0 +1,101 @@
+cliente: la-bolla
+mese: "2027-02"
+stato_piano: bozza
+aggiornato: "2026-12-10"
+
+strategia:
+  obiettivo_mese: "Vendere rituali da regalare online (voucher e gift card) per San Valentino e per gli anniversari"
+  pilastri:
+  - nome: "Ricorrenze da regalare"
+    perche: "Il regalo «di tempo» è il motivo n.1 per acquistare dal sito: un reel per ricorrenza, con chiusura «Regala un rituale»"
+  ricorrenze:
+  - data: "2027-02-14"
+    nome: "San Valentino"
+    uso: "Reel il 6/02, una settimana prima, per lasciare tempo di comprare il voucher"
+  note_per_edoardo: "1) Solo due reel nel mese: se vuoi tenere il ritmo servono altri contenuti (foto o grafiche). 2) Chiedere a Sara se per San Valentino c'è un rituale o una gift card dedicata: oggi in info.md non c'è nessuna promo."
+
+post:
+- id: "2027-02-06-a"
+  data: "2027-02-06"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Ricorrenze da regalare"
+  obiettivo: "Vendita voucher online"
+  idea: "San Valentino: i fiori appassiscono, il benessere resta. Regala un rituale"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\18) San Valentino.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\18) San Valentino.mp4
+  caption: |
+    I fiori appassiscono. Il benessere resta.
+
+    Per San Valentino scegli un regalo che dica davvero «mi prendo cura di te». Un rituale in Bolla è tempo per sé: massaggi, relax e capelli curati con calma.
+
+    Perché l'amore passa anche dalle piccole attenzioni. Lo scegli dal sito in un minuto e arriva via email nel giorno che decidi tu, anche il 14 febbraio. 🤍
+
+    Regala un rituale: link in bio.
+  caption_facebook: |
+    I fiori appassiscono. Il benessere resta.
+
+    Per San Valentino scegli un regalo che dica davvero «mi prendo cura di te». Un rituale in Bolla è tempo per sé: massaggi, relax e capelli curati con calma.
+
+    Perché l'amore passa anche dalle piccole attenzioni. Lo scegli dal sito in un minuto e arriva via email nel giorno che decidi tu, anche il 14 febbraio. 🤍
+
+    Regala un rituale: https://labollahairspa.it/regala
+
+    #labollahairspa #sanvalentino #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#sanvalentino", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che propone un rituale come regalo di San Valentino"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2027-02-11-a"
+  data: "2027-02-11"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Ricorrenze da regalare"
+  obiettivo: "Vendita voucher online"
+  idea: "Anniversario: dopo tanti anni, regala tempo e benessere"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\17) Regalo Anniversario.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\17) Regalo Anniversario.mp4
+  caption: |
+    Dopo tanti anni insieme, cosa si regala ancora?
+
+    I regali più belli non sono oggetti: sono quelli che fanno sentire una persona importante. Per l'anniversario scegli qualcosa che parli di cura, di tempo e di benessere.
+
+    In Bolla ogni rituale si costruisce su misura, perché ogni persona merita attenzioni speciali. Lo regali dal sito in un minuto, con un voucher che arriva via email nel giorno che scegli tu.
+
+    Regala un rituale: link in bio.
+  caption_facebook: |
+    Dopo tanti anni insieme, cosa si regala ancora?
+
+    I regali più belli non sono oggetti: sono quelli che fanno sentire una persona importante. Per l'anniversario scegli qualcosa che parli di cura, di tempo e di benessere.
+
+    In Bolla ogni rituale si costruisce su misura, perché ogni persona merita attenzioni speciali. Lo regali dal sito in un minuto, con un voucher che arriva via email nel giorno che scegli tu.
+
+    Regala un rituale: https://labollahairspa.it/regala
+
+    #labollahairspa #hairspa #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che propone un rituale come regalo per l'anniversario"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

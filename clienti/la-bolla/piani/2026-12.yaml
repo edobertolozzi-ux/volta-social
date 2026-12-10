@@ -1,7 +1,7 @@
 cliente: la-bolla
 mese: "2026-12"
 stato_piano: approvato
-aggiornato: "2026-11-28"
+aggiornato: "2026-12-10"
 
 strategia:
   obiettivo_mese: "Vendere i rituali di Natale «Coccole sotto l'albero» come regalo online su labollahairspa.it/regala e far prenotare chi li riceve (voucher validi fino al 31/03/2027)"
@@ -12,6 +12,8 @@ strategia:
     perche: "Toglie l'ultimo ostacolo all'acquisto: un minuto dal sito, voucher via email nel giorno scelto, anche la mattina di Natale"
   - nome: "Il tempo in Bolla"
     perche: "Le foto vere di mani, acqua e penombra fanno sentire il regalo prima di comprarlo"
+  - nome: "Spiegare la hair spa"
+    perche: "Dal 15/12 cinque reel (11, 14, 6, 9, 13) spiegano cos'è una hair spa e portano alla prima analisi della cute; la serie continua a inizio gennaio, poi l'intervista «Sara racconta La Bolla» dal 12/01"
   ricorrenze:
   - data: "2026-12-08"
     nome: "Immacolata"
@@ -584,6 +586,233 @@ post:
   primo_commento: ""
   alt_text: "La cascata d'acqua del lavatesta sui capelli di una donna"
   stato: approvato
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+  # ------------------------------------------------------------ reel «Spiegare la hair spa» (aggiunti il 10/12)
+- id: "2026-12-15-a"
+  data: "2026-12-15"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "I quattro rituali in un solo reel: Piega in Bolla, La Culla, Flow in Bolla, Il Rifugio Rigenerante"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\11) Trattamenti La Bolla i Pacchetti.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\11) Trattamenti La Bolla i Pacchetti.mp4
+  caption: |
+    Quattro rituali, quattro modi di prenderti cura di te.
+
+    Piega in Bolla è il più essenziale: aromaterapia, trattamento purificante e massaggio Ayurveda. La Culla va più in profondità, con consulenza tricologica, vapore e maschera alla giada.
+
+    Flow in Bolla è la totale immersione, con lo Shirodhara e il massaggio Ayurveda fino alle gambe. Il Rifugio Rigenerante è un privè raffinato, pensato per ritrovare calma.
+
+    Quale sarà la tua prima volta in Bolla?
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Quattro rituali, quattro modi di prenderti cura di te.
+
+    Piega in Bolla è il più essenziale: aromaterapia, trattamento purificante e massaggio Ayurveda. La Culla va più in profondità, con consulenza tricologica, vapore e maschera alla giada.
+
+    Flow in Bolla è la totale immersione, con lo Shirodhara e il massaggio Ayurveda fino alle gambe. Il Rifugio Rigenerante è un privè raffinato, pensato per ritrovare calma.
+
+    Quale sarà la tua prima volta in Bolla?
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che presenta i quattro rituali per cute e capelli tra lavatesta, massaggi e luce soffusa"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2026-12-17-a"
+  data: "2026-12-17"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "Il tricovisore: cos'è e perché ogni rituale parte da lì"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\14) Tricovisore.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\14) Tricovisore.mp4
+  caption: |
+    Quello che vedi allo specchio non è tutto.
+
+    Per questo, prima di iniziare, guardiamo molto più da vicino. Il tricovisore è uno strumento professionale che osserva cute e capelli nel dettaglio e ci mostra quello che a occhio nudo non si vede.
+
+    È il primo passo di ogni rituale: ci aiuta a capire davvero di cosa hanno bisogno i tuoi capelli e la tua cute, e a scegliere insieme il percorso più adatto a te. Prima di trattarli, vogliamo conoscerli. 🤍
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Quello che vedi allo specchio non è tutto.
+
+    Per questo, prima di iniziare, guardiamo molto più da vicino. Il tricovisore è uno strumento professionale che osserva cute e capelli nel dettaglio e ci mostra quello che a occhio nudo non si vede.
+
+    È il primo passo di ogni rituale: ci aiuta a capire davvero di cosa hanno bisogno i tuoi capelli e la tua cute, e a scegliere insieme il percorso più adatto a te. Prima di trattarli, vogliamo conoscerli. 🤍
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadellacute #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla in cui si spiega il tricovisore, lo strumento che osserva da vicino cute e capelli"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2026-12-20-a"
+  data: "2026-12-20"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "Tre false credenze sui capelli smontate una per una"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\6) 3 cose sbagliate sui capelli.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\6) 3 cose sbagliate sui capelli.mp4
+  caption: |
+    Tre cose che ti hanno sempre detto sui capelli. E non sono vere.
+
+    «Lavarli spesso li rovina.» Non conta quante volte, ma come e con cosa li lavi: una cute non pulita si irrita.
+
+    «La forfora è pelle secca.» Spesso è il contrario: una cute grassa e fuori equilibrio, che i prodotti idratanti possono peggiorare.
+
+    «Basta trovare lo shampoo giusto.» Nessuno shampoo lavora in profondità sulla cute: per questo serve un trattamento professionale.
+
+    In Bolla si parte dalla cute.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Tre cose che ti hanno sempre detto sui capelli. E non sono vere.
+
+    «Lavarli spesso li rovina.» Non conta quante volte, ma come e con cosa li lavi: una cute non pulita si irrita.
+
+    «La forfora è pelle secca.» Spesso è il contrario: una cute grassa e fuori equilibrio, che i prodotti idratanti possono peggiorare.
+
+    «Basta trovare lo shampoo giusto.» Nessuno shampoo lavora in profondità sulla cute: per questo serve un trattamento professionale.
+
+    In Bolla si parte dalla cute.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadellacute #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#curadellacute", "#borgoamozzano", "#valledelserchio", "#mediavalledelserchio"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che smonta tre false credenze comuni sulla cura dei capelli"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2026-12-26-a"
+  data: "2026-12-26"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "In inverno i capelli cadono di più: caduta di stagione o cute da seguire? Lo dice l'analisi"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\9) In inverno i capelli cadono di più.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\9) In inverno i capelli cadono di più.mp4
+  caption: |
+    Più capelli nella spazzola del solito? Non sei sola.
+
+    In inverno la caduta dei capelli aumenta, ed è normale. Ma allo specchio non si distingue una caduta di stagione da una cute che, dopo mesi di sole, mare e salsedine, fatica a ritrovare il suo equilibrio da sola.
+
+    Con il tricovisore sì. Per questo partiamo sempre da un'analisi: per capire insieme se alla tua cute serve solo tempo o un trattamento mirato, costruito su di te.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    Più capelli nella spazzola del solito? Non sei sola.
+
+    In inverno la caduta dei capelli aumenta, ed è normale. Ma allo specchio non si distingue una caduta di stagione da una cute che, dopo mesi di sole, mare e salsedine, fatica a ritrovare il suo equilibrio da sola.
+
+    Con il tricovisore sì. Per questo partiamo sempre da un'analisi: per capire insieme se alla tua cute serve solo tempo o un trattamento mirato, costruito su di te.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #curadeicapelli #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla sulla caduta stagionale dei capelli in inverno e sull'analisi della cute"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
+- id: "2026-12-29-a"
+  data: "2026-12-29"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Spiegare la hair spa"
+  obiettivo: "Prenotazioni della prima analisi"
+  idea: "«Una hair spa è un lusso?» Facciamo i conti con i prodotti comprati a caso"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\13) Prodotti vs Trattamento quanto spendi.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\13) Prodotti vs Trattamento quanto spendi.mp4
+  caption: |
+    «Una hair spa? Bella idea, ma è un lusso.» Aspetta, facciamo due conti.
+
+    Apri il mobiletto del bagno. Quanti prodotti hai comprato per un problema che non si è mai sistemato? Lo shampoo per la forfora, la maschera per i capelli secchi, la fiala che prometteva tutto. Sommali.
+
+    La differenza è che quei prodotti si scelgono alla cieca. Noi partiamo dopo aver visto da vicino cosa serve davvero alla tua cute.
+
+    Un trattamento mirato non è un lusso: è smettere di comprare a caso.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270.
+  caption_facebook: |
+    «Una hair spa? Bella idea, ma è un lusso.» Aspetta, facciamo due conti.
+
+    Apri il mobiletto del bagno. Quanti prodotti hai comprato per un problema che non si è mai sistemato? Lo shampoo per la forfora, la maschera per i capelli secchi, la fiala che prometteva tutto. Sommali.
+
+    La differenza è che quei prodotti si scelgono alla cieca. Noi partiamo dopo aver visto da vicino cosa serve davvero alla tua cute.
+
+    Un trattamento mirato non è un lusso: è smettere di comprare a caso.
+
+    Prenota la tua prima analisi su WhatsApp allo 0583 1381270 o da qui: https://labollahairspa.it/prenota
+
+    #labollahairspa #hairspa #borgoamozzano
+  hashtag: ["#labollahairspa", "#hairspa", "#curadeicapelli", "#borgoamozzano", "#valledelserchio", "#toscana"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla che mette a confronto i tanti prodotti comprati a caso con un trattamento mirato"
+  stato: pronto
   revisione: {esito: "", note: ""}
   note_edoardo: ""
   scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}

@@ -1,0 +1,62 @@
+cliente: la-bolla
+mese: "2027-03"
+stato_piano: bozza
+aggiornato: "2026-12-10"
+
+strategia:
+  obiettivo_mese: "Proporre un rituale per la Festa della donna, da regalare o da regalarsi"
+  pilastri:
+  - nome: "Ricorrenze da regalare"
+    perche: "La Festa della donna come invito a prendersi tempo per sé: si regala dal sito"
+  ricorrenze:
+  - data: "2027-03-08"
+    nome: "Festa della donna"
+    uso: "Reel il 4/03, qualche giorno prima"
+  - data: "2027-03-31"
+    nome: "Scadenza voucher di Natale"
+    uso: "I voucher di Natale valgono fino al 31/03/2027: utile un promemoria a metà mese"
+  note_per_edoardo: "1) Un solo reel nel mese: il resto del piano è da costruire. 2) Promemoria scadenza voucher di Natale (31/03) da valutare."
+
+post:
+- id: "2027-03-04-a"
+  data: "2027-03-04"
+  ora: "19:00"
+  canali: [instagram, facebook]
+  formato: reel
+  pilastro: "Ricorrenze da regalare"
+  obiettivo: "Vendita voucher online"
+  idea: "8 marzo: non solo mimose, un rituale per rallentare. Da regalare o regalarsi"
+  media:
+    lavorazione: nessuna
+    sorgente:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\15) Festa della Donna.mp4
+    template: ""
+    testi_grafica: []
+    prompt_ai: ""
+    pronto:
+    - C:\Users\stefa\OneDrive\Desktop\La Bolla - video social\15) Festa della Donna.mp4
+  caption: |
+    L'8 marzo non è solo mimose.
+
+    È il momento giusto per ricordare a ogni donna quanto sia importante prendersi cura di sé. Per qualche ora il telefono può aspettare, gli impegni possono aspettare, il mondo può aspettare.
+
+    In Bolla ogni rituale è un invito a rallentare, respirare e ritrovare il tuo equilibrio. Perché stare bene con se stesse è il regalo più bello: da fare a chi vuoi bene, o a te. 🌿
+
+    Regala un rituale: link in bio.
+  caption_facebook: |
+    L'8 marzo non è solo mimose.
+
+    È il momento giusto per ricordare a ogni donna quanto sia importante prendersi cura di sé. Per qualche ora il telefono può aspettare, gli impegni possono aspettare, il mondo può aspettare.
+
+    In Bolla ogni rituale è un invito a rallentare, respirare e ritrovare il tuo equilibrio. Perché stare bene con se stesse è il regalo più bello: da fare a chi vuoi bene, o a te. 🌿
+
+    Regala un rituale: https://labollahairspa.it/regala
+
+    #labollahairspa #hairspa #lucca
+  hashtag: ["#labollahairspa", "#hairspa", "#ritualecapelli", "#borgoamozzano", "#valledelserchio", "#lucca"]
+  primo_commento: ""
+  alt_text: "Video verticale girato a La Bolla per la Festa della donna, sul tempo da dedicare a sé"
+  stato: pronto
+  revisione: {esito: "", note: ""}
+  note_edoardo: ""
+  scheduler: {job_id: "", request_id: "", programmato_il: "", canali_job: [], piattaforme: {}, tentativi: [], url: "", errore: ""}
